@@ -1,0 +1,1199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Arunjit K — Senior Security Analyst</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0F0C0A}
+*{box-sizing:border-box}
+a{color:var(--acc);text-decoration:none}
+a:hover{color:var(--acc-hi)}
+.theme-dark{--bg:#0F0C0A;--bg-rgb:15,12,10;--bg2:#15110E;--surf:#1B1612;--surf-rgb:27,22,18;--surf2:#251D17;--term:#0A0806;--text:#F3ECE4;--text2:#DCD2C6;--muted:#BDB2A6;--dim:#9C9186;--faint:#3D332B;--hi:#FFFFFF;--ink:255,255,255;--acc:#FFB547;--acc-rgb:255,181,71;--acc-hi:#FFCF85;--acc-mid:#FF9A5C;--on-acc:#1A1105;--acc2s:#FF7052;--acc2-rgb:255,112,82;--acc2t:#FFB4A2;--okc:#6FD99A;--ok-rgb:111,217,154;--okt:#C6F0D5;--goldc:#FFD68C;--gold-rgb:255,214,140;--goldt:#FFE7BF;--bad:#FF6B5B;--bad-rgb:255,107,91;--err:#FFB4A8;--float:rgba(27,22,18,.95);--shade:0,0,0;color:var(--text)}
+.theme-light{--bg:#F5F7FA;--bg-rgb:245,247,250;--bg2:#EBEFF5;--surf:#FFFFFF;--surf-rgb:255,255,255;--surf2:#E6EEFB;--term:#FFFFFF;--text:#0B1220;--text2:#2D3748;--muted:#4A5568;--dim:#5B6577;--faint:#C3CCD8;--hi:#0B1220;--ink:11,18,32;--acc:#0A5FE6;--acc-rgb:10,95,230;--acc-hi:#0047B8;--acc-mid:#5B8DEF;--on-acc:#FFFFFF;--acc2s:#FF6A3D;--acc2-rgb:255,106,61;--acc2t:#C2410C;--okc:#12A866;--ok-rgb:18,168,102;--okt:#0B6E44;--goldc:#D18A00;--gold-rgb:209,138,0;--goldt:#8A5A00;--bad:#E5484D;--bad-rgb:229,72,77;--err:#C53030;--float:rgba(255,255,255,.97);--shade:40,55,85;color:var(--text)}
+.theme-light .card{background:#FFFFFF;box-shadow:0 1px 2px rgba(11,18,32,.05)}
+.theme-light .simcard{background:#FFFFFF}
+.lbl{font-family:'JetBrains Mono',ui-monospace,Menlo,monospace;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
+.mono{font-family:'JetBrains Mono',ui-monospace,Menlo,monospace}
+.disp{font-family:'Space Grotesk','Segoe UI',system-ui,sans-serif;letter-spacing:-.02em}
+.card{background:linear-gradient(180deg,rgba(var(--ink),.045),rgba(var(--ink),.012));border:1px solid rgba(var(--ink),.08);border-radius:20px}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;border:1px solid rgba(var(--ink),.1);background:rgba(var(--ink),.03);font-size:13px;line-height:1.3;color:var(--text2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:12px;font:600 15px/1 'Inter',system-ui,sans-serif;cursor:pointer;border:0;transition:background .2s,border-color .2s,transform .2s}
+.btn-p{background:var(--acc);color:var(--on-acc)}
+.btn-p:hover{background:var(--acc-hi);color:var(--on-acc);transform:translateY(-2px)}
+.btn-g{background:transparent;border:1px solid rgba(var(--ink),.18);color:var(--text)}
+.btn-g:hover{border-color:var(--acc);color:var(--hi);transform:translateY(-2px)}
+.navlink{color:var(--muted);font-size:14px;font-weight:500;padding:12px 4px}
+.navlink:hover{color:var(--hi)}
+.tilt{transition:transform .6s cubic-bezier(.2,.7,.2,1),border-color .3s,box-shadow .6s;transform:perspective(1100px) rotateX(0deg) rotateY(0deg)}
+.tilt:hover{transform:perspective(1100px) rotateX(5deg) rotateY(-6deg) translateY(-8px);border-color:rgba(var(--acc-rgb),.45);box-shadow:0 30px 60px -30px rgba(var(--acc-rgb),.35)}
+.lift{transition:transform .35s ease,border-color .3s}
+.lift:hover{transform:translateY(-4px);border-color:rgba(var(--acc-rgb),.4)}
+.tab{cursor:pointer;font:500 13px/1 'Inter',system-ui,sans-serif;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid rgba(var(--ink),.12);background:transparent;color:var(--muted);transition:all .2s}
+.tab:hover{color:var(--hi);border-color:rgba(var(--ink),.3)}
+.tab-on{background:var(--acc);border-color:var(--acc);color:var(--on-acc)}
+.tab-on:hover{color:var(--on-acc);border-color:var(--acc)}
+.ring{position:absolute;inset:0;border-radius:50%;border:1px solid rgba(var(--acc-rgb),.26)}
+.lat{position:absolute;left:50%;top:50%;border-radius:50%;border:1px solid rgba(var(--acc-rgb),.22)}
+.node{position:absolute;left:50%;top:50%;width:8px;height:8px;margin:-4px 0 0 -4px;border-radius:50%;background:var(--acc);box-shadow:0 0 12px 3px rgba(var(--acc-rgb),.7)}
+.node-r{background:var(--bad);box-shadow:0 0 14px 4px rgba(var(--bad-rgb),.75)}
+.face{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;border:1px solid rgba(var(--acc-rgb),.5);background:rgba(var(--surf-rgb),.88);font-family:'JetBrains Mono',ui-monospace,monospace;font-size:12px;letter-spacing:.18em;color:var(--acc-hi)}
+.plate{position:absolute;inset:0;border-radius:18px;display:flex;align-items:flex-end;padding:18px;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+.bento{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));grid-auto-rows:210px;grid-auto-flow:dense;gap:12px}
+.tile{position:relative;overflow:hidden;border-radius:16px;border:1px solid rgba(var(--ink),.08);padding:0;margin:0;cursor:zoom-in;background:var(--surf);transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s,border-color .3s;transform:perspective(900px) rotateX(0deg) rotateY(0deg)}
+.tile img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.tile:hover{transform:perspective(900px) rotateX(4deg) rotateY(-4deg) translateY(-4px);border-color:rgba(var(--acc-rgb),.5);box-shadow:0 30px 50px -25px rgba(var(--shade),.9);z-index:2}
+.tile:hover img{transform:scale(1.06)}
+.tile:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.t-big{grid-column:span 2;grid-row:span 2}
+.t-tall{grid-row:span 2}
+.t-wide{grid-column:span 2}
+.cap{position:absolute;left:0;right:0;bottom:0;padding:36px 14px 12px;background:linear-gradient(to top,rgba(3,6,12,.88),rgba(3,6,12,0));text-align:left;display:flex;flex-direction:column;gap:2px;opacity:0;transform:translateY(8px);transition:opacity .35s,transform .35s}
+.tile:hover .cap,.tile:focus-visible .cap{opacity:1;transform:none}
+.ring3d:hover .a-spin,.ring3d:focus-within .a-spin{animation-play-state:paused}
+.rcard{position:absolute;left:50%;top:50%;width:150px;height:200px;margin:-100px 0 0 -75px;padding:0;border-radius:14px;overflow:hidden;border:1px solid rgba(var(--ink),.16);background:var(--surf);cursor:zoom-in;backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:0 24px 40px -20px rgba(var(--shade),.9);transition:border-color .3s}
+.rcard:hover,.rcard:focus-visible{border-color:var(--acc);outline:none}
+.rcard img{width:100%;height:100%;object-fit:cover;display:block}
+.lightbox{position:absolute;z-index:90;left:50%;transform:translateX(-50%);width:min(1120px,calc(100% - 32px));display:flex;flex-direction:column;gap:14px;animation:pop .35s cubic-bezier(.2,.7,.2,1)}
+.lbnav{position:absolute;top:50%;margin-top:-24px;width:48px;height:48px;border-radius:50%;border:1px solid rgba(var(--ink),.22);background:rgba(var(--bg-rgb),.72);color:var(--hi);display:flex;align-items:center;justify-content:center;cursor:pointer;transition:background .2s,color .2s}
+.lbnav:hover,.lbnav:focus-visible{background:var(--acc);color:var(--on-acc);outline:none}
+.input{width:100%;min-height:48px;padding:12px 14px;border-radius:12px;border:1px solid rgba(var(--ink),.12);background:rgba(var(--ink),.03);color:var(--text);font:400 15px/1.4 'Inter',system-ui,sans-serif}
+.input:focus{outline:2px solid var(--acc);outline-offset:1px;border-color:transparent}
+.input::placeholder{color:var(--dim)}
+.marquee-track{display:flex;gap:48px;width:max-content;animation:marquee 38s linear infinite}
+.simcard{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:16px;align-items:center;width:100%;min-height:72px;padding:18px 22px;border-radius:16px;border:1px solid rgba(var(--ink),.08);background:rgba(var(--ink),.025);cursor:pointer;font:inherit;color:inherit;text-align:left;transition:border-color .25s,background .25s,transform .25s}
+.simcard:hover{border-color:rgba(var(--acc-rgb),.4);transform:translateX(4px)}
+.simcard:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.simcard-on{border-color:var(--acc);background:rgba(var(--acc-rgb),.08)}
+.simcard-on:hover{border-color:var(--acc)}
+.overlay{position:absolute;inset:0;z-index:80;background:rgba(3,6,12,.7);backdrop-filter:blur(4px)}
+.modal{position:absolute;z-index:90;left:50%;transform:translateX(-50%);width:min(460px,calc(100% - 32px));padding:28px;border-radius:20px;background:var(--surf);border:1px solid rgba(var(--acc-rgb),.35);box-shadow:0 40px 80px -30px rgba(var(--shade),.9);display:flex;flex-direction:column;gap:16px;animation:pop .35s cubic-bezier(.2,.7,.2,1)}
+.chatpanel{position:absolute;z-index:70;width:min(380px,calc(100% - 32px));height:460px;border-radius:20px;background:var(--surf);border:1px solid rgba(var(--acc-rgb),.3);box-shadow:0 40px 80px -30px rgba(var(--shade),.9);display:flex;flex-direction:column;overflow:hidden;animation:rise .35s cubic-bezier(.2,.7,.2,1)}
+.bub{max-width:82%;padding:10px 14px;border-radius:16px;font-size:14px;line-height:1.45;white-space:pre-wrap;word-break:break-word}
+.bub-them{background:rgba(var(--ink),.07);color:var(--text);border-bottom-left-radius:4px;align-self:flex-start}
+.bub-me{background:var(--acc);color:var(--on-acc);border-bottom-right-radius:4px;align-self:flex-end}
+.iconbtn{flex:none;width:44px;height:44px;border-radius:10px;border:0;background:transparent;color:var(--muted);display:flex;align-items:center;justify-content:center;cursor:pointer}
+.iconbtn:hover{background:rgba(var(--ink),.07);color:var(--hi)}
+.iconbtn-p{background:var(--acc);color:var(--on-acc)}
+.iconbtn-p:hover{background:var(--acc-hi);color:var(--on-acc)}
+.err{font-size:14px;color:var(--err)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.btn:disabled{opacity:.6;cursor:progress;transform:none}
+@keyframes pop{from{opacity:0;transform:translateX(-50%) translateY(14px) scale(.97)}to{opacity:1;transform:translateX(-50%)}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+@keyframes spinY{to{transform:rotateY(360deg)}}
+@keyframes spinZ{to{transform:rotateZ(360deg)}}
+@keyframes floatY{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+@keyframes marquee{to{transform:translateX(-50%)}}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.8)}}
+@keyframes floor{to{background-position:0 64px,0 0}}
+@keyframes cube{0%{transform:rotateX(-22deg) rotateY(0deg)}100%{transform:rotateX(-22deg) rotateY(360deg)}}
+@keyframes liftZ{0%,100%{transform:translateZ(0)}50%{transform:translateZ(22px)}}
+@keyframes cardSway{0%,100%{transform:rotateY(-16deg) rotateX(8deg)}50%{transform:rotateY(-6deg) rotateX(3deg)}}
+.a-spin{animation:spinY 36s linear infinite}
+.a-orbit{animation:spinZ 14s linear infinite}
+.a-float{animation:floatY 6s ease-in-out infinite}
+.a-pulse{animation:pulse 2s ease-in-out infinite}
+.a-floor{animation:floor 2.4s linear infinite}
+.a-cube{animation:cube 18s linear infinite}
+.a-lift{animation:liftZ 4.5s ease-in-out infinite}
+.a-sway{animation:cardSway 9s ease-in-out infinite}
+.still *{animation-play-state:paused !important}
+@media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.a-bob{animation:bob 7s ease-in-out infinite}
+[data-root]{--sec:128px;--hero-t:88px;--hero-b:120px;--cp:32px;--cp2:28px;--cp3:40px}
+.burger{display:none}
+.mlink{display:flex;align-items:center;min-height:48px;padding:0 4px;font-size:17px;font-weight:500;color:var(--text);border-bottom:1px solid rgba(var(--ink),.06)}
+.mlink:hover{color:var(--acc)}
+@media (hover: none){.tilt:hover,.lift:hover,.simcard:hover,.btn-p:hover,.btn-g:hover,.tile:hover{transform:none;box-shadow:none}.tile:hover img{transform:none}.cap{opacity:1;transform:none;padding:24px 10px 8px}}
+@media (max-width: 1100px){.hide-md{display:none !important}}
+@media (max-width: 1080px){.navlinks{display:none !important}.burger{display:flex}}
+@media (min-width: 1081px){.mnav{display:none !important}}
+@media (max-width: 900px){[data-root]{--sec:96px;--hero-t:64px;--hero-b:88px}}
+@media (max-width: 640px){[data-root]{--sec:72px;--hero-t:40px;--hero-b:56px;--cp:22px;--cp2:20px;--cp3:24px}.scene-scale{transform:scale(.72);transform-origin:50% 0}.hero-scene{height:440px !important}.hide-sm{display:none !important}.bento{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:150px}.ring-scale{transform:scale(.62)}.ring-box{height:320px !important}.stack-scale{transform:scale(.7)}.stack-box{height:420px !important}.simcard{grid-template-columns:minmax(0,1fr) auto;row-gap:4px;padding:16px 18px}.simcard>span:first-child{grid-column:1/-1}.tab{min-height:44px}.ttl-lg{font-size:32px !important}}
+</style>
+</helmet>
+
+<div class="{{rootCls}}" data-root="1" style="transition: background-color .4s ease; position: relative; min-height: 100vh; background: var(--bg); color: var(--text); font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif; font-size: 16px; line-height: 1.6; overflow-x: clip">
+
+<!-- ═══ NAV ═══ -->
+<header style="position: sticky; top: 0; z-index: 50; background: rgba(var(--bg-rgb),.78); backdrop-filter: blur(14px); border-bottom: 1px solid rgba(var(--ink),.06)">
+<nav aria-label="Main" style="max-width: 1240px; margin: 0 auto; padding: 0 24px; height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 24px">
+<a href="#top" style="display: flex; align-items: center; gap: 12px; color: var(--text)">
+<span class="disp" style="width: 38px; height: 38px; border-radius: 10px; display: flex; align-items: center; justify-content: center; background: var(--surf2); border: 1px solid rgba(var(--acc-rgb),.45); color: var(--acc); font-weight: 700; font-size: 15px">AK</span>
+<span class="disp" style="font-weight: 600; font-size: 17px">Arunjit K</span>
+</a>
+<div class="navlinks" style="display: flex; align-items: center; gap: 26px">
+<a class="navlink" href="#about">About</a>
+<a class="navlink" href="#experience">Experience</a>
+<a class="navlink" href="#expertise">Expertise</a>
+<a class="navlink" href="#work">Work</a>
+<a class="navlink" href="#credentials">Credentials</a>
+<a class="navlink" href="#labs">Labs</a>
+</div>
+<div style="display: flex; align-items: center; gap: 10px">
+<button type="button" class="iconbtn" aria-label="{{themeLabel}}" title="{{themeLabel}}" onClick="{{toggleTheme}}" style="border: 1px solid rgba(var(--ink),.14)">
+<sc-if value="{{isDark}}" hint-placeholder-val="{{ true }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg></sc-if>
+<sc-if value="{{isLight}}" hint-placeholder-val="{{ false }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path></svg></sc-if>
+</button>
+<a class="btn btn-p hide-sm" href="#contact" style="min-height: 44px; padding: 0 18px; font-size: 14px">Hire me</a>
+<button type="button" class="iconbtn burger" aria-label="{{navLabel}}" aria-expanded="{{navExpanded}}" aria-controls="mobile-menu" onClick="{{toggleNav}}" style="border: 1px solid rgba(var(--ink),.14)">
+<sc-if value="{{navClosed}}" hint-placeholder-val="{{ true }}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></sc-if>
+<sc-if value="{{navOpen}}" hint-placeholder-val="{{ false }}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"></path></svg></sc-if>
+</button>
+</div>
+</nav>
+<sc-if value="{{navOpen}}" hint-placeholder-val="{{ false }}">
+<div id="mobile-menu" class="mnav" style="max-width: 1240px; margin: 0 auto; padding: 4px 24px 24px; display: flex; flex-direction: column">
+<a class="mlink" href="#about" onClick="{{closeNav}}">About</a>
+<a class="mlink" href="#experience" onClick="{{closeNav}}">Experience</a>
+<a class="mlink" href="#expertise" onClick="{{closeNav}}">Expertise</a>
+<a class="mlink" href="#work" onClick="{{closeNav}}">Work</a>
+<a class="mlink" href="#credentials" onClick="{{closeNav}}">Credentials</a>
+<a class="mlink" href="#labs" onClick="{{closeNav}}">Labs</a>
+<a class="mlink" href="#photography" onClick="{{closeNav}}">Photography</a>
+<a class="btn btn-p" href="#contact" onClick="{{closeNav}}" style="margin-top: 18px">Hire me</a>
+</div>
+</sc-if>
+</header>
+
+<!-- ═══ HERO ═══ -->
+<section id="top" onMouseMove="{{onMove}}" onMouseLeave="{{onLeave}}" style="position: relative; overflow: hidden; border-bottom: 1px solid rgba(var(--ink),.06)">
+<div aria-hidden="true" style="position: absolute; left: 50%; top: 44%; width: 900px; height: 900px; margin-left: -60px; transform: translate(-10%,-50%); background: radial-gradient(circle, rgba(var(--acc-rgb),.13) 0%, rgba(var(--acc-rgb),0) 60%); pointer-events: none"></div>
+<div aria-hidden="true" style="position: absolute; left: -10%; right: -10%; bottom: -40px; height: 360px; perspective: 520px; pointer-events: none; -webkit-mask-image: linear-gradient(to top, #000 10%, transparent 90%); mask-image: linear-gradient(to top, #000 10%, transparent 90%)">
+<div class="a-floor" style="position: absolute; inset: 0; transform: rotateX(72deg); transform-origin: 50% 100%; background-image: linear-gradient(rgba(var(--acc-rgb),.22) 1px, transparent 1px), linear-gradient(90deg, rgba(var(--acc-rgb),.16) 1px, transparent 1px); background-size: 64px 64px, 64px 64px"></div>
+</div>
+
+<div style="position: relative; max-width: 1240px; margin: 0 auto; padding: var(--hero-t) 24px var(--hero-b); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr)); gap: 40px; align-items: center">
+<div style="display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center">
+<span class="chip" style="border-color: rgba(var(--ok-rgb),.35); color: var(--okt)"><span class="a-pulse" style="width: 8px; height: 8px; border-radius: 50%; background: var(--okc)"></span>Open to full-time roles &amp; freelance work</span>
+</div>
+<div class="lbl">Senior Security Analyst III · Bangalore, India</div>
+<h1 class="disp" style="margin: 0; font-size: clamp(38px, 6.2vw, 84px); line-height: .98; font-weight: 700; text-wrap: balance">I hunt threats before they become <span style="color: var(--acc)">incidents.</span></h1>
+<p style="margin: 0; max-width: 560px; font-size: 18px; line-height: 1.65; color: var(--muted); text-wrap: pretty">9+ years across threat hunting, incident response and cloud security. I've built a SOC from the ground up, written the playbooks it runs on, and led investigations from first alert to remediation.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a class="btn btn-p" href="#contact">Start a conversation
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<button type="button" class="btn btn-g" onClick="{{openResume}}">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"></path></svg>Download résumé</button>
+</div>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; max-width: 520px; margin-top: 12px; border-top: 1px solid rgba(var(--ink),.08); padding-top: 24px">
+<div style="display: flex; flex-direction: column; gap: 4px"><span class="disp" style="font-size: 36px; font-weight: 700; line-height: 1">9+</span><span style="font-size: 13px; color: var(--dim)">Years in security</span></div>
+<div style="display: flex; flex-direction: column; gap: 4px; padding-left: 20px; border-left: 1px solid rgba(var(--ink),.08)"><span class="disp" style="font-size: 36px; font-weight: 700; line-height: 1">13</span><span style="font-size: 13px; color: var(--dim)">Certifications</span></div>
+<div style="display: flex; flex-direction: column; gap: 4px; padding-left: 20px; border-left: 1px solid rgba(var(--ink),.08)"><span class="disp" style="font-size: 36px; font-weight: 700; line-height: 1">3</span><span style="font-size: 13px; color: var(--dim)">Spot awards</span></div>
+</div>
+</div>
+
+<!-- 3D scene -->
+<div class="hero-scene" style="position: relative; height: 600px; display: flex; align-items: flex-start; justify-content: center; padding-top: 16px">
+<div class="scene-scale" style="position: relative; width: 440px; height: 440px">
+<div aria-hidden="true" style="position: absolute; inset: 0; transform-style: preserve-3d; transition: transform .5s cubic-bezier(.2,.7,.2,1); transform: perspective(1400px) rotateX({{rx}}deg) rotateY({{ry}}deg)">
+<div style="position: absolute; inset: 22%; border-radius: 50%; background: radial-gradient(circle at 40% 35%, rgba(var(--acc-rgb),.35), rgba(var(--acc-rgb),.06) 55%, transparent 72%); filter: blur(6px)"></div>
+<div style="position: absolute; inset: 0; transform-style: preserve-3d; transform: rotateX(-14deg) rotateZ(10deg)">
+<div class="a-spin" style="position: absolute; inset: 0; transform-style: preserve-3d">
+<div class="ring" style="transform: rotateY(0deg)"></div>
+<div class="ring" style="transform: rotateY(20deg)"></div>
+<div class="ring" style="transform: rotateY(40deg)"></div>
+<div class="ring" style="transform: rotateY(60deg)"></div>
+<div class="ring" style="transform: rotateY(80deg)"></div>
+<div class="ring" style="transform: rotateY(100deg)"></div>
+<div class="ring" style="transform: rotateY(120deg)"></div>
+<div class="ring" style="transform: rotateY(140deg)"></div>
+<div class="ring" style="transform: rotateY(160deg)"></div>
+<div class="lat" style="width: 440px; height: 440px; margin: -220px 0 0 -220px; transform: rotateX(90deg); border-color: rgba(var(--acc-rgb),.5)"></div>
+<div class="lat" style="width: 414px; height: 414px; margin: -207px 0 0 -207px; transform: rotateX(90deg) translateZ(74px)"></div>
+<div class="lat" style="width: 414px; height: 414px; margin: -207px 0 0 -207px; transform: rotateX(90deg) translateZ(-74px)"></div>
+<div class="lat" style="width: 326px; height: 326px; margin: -163px 0 0 -163px; transform: rotateX(90deg) translateZ(148px)"></div>
+<div class="lat" style="width: 326px; height: 326px; margin: -163px 0 0 -163px; transform: rotateX(90deg) translateZ(-148px)"></div>
+<div class="node" style="transform: rotateY(20deg) rotateX(18deg) translateZ(220px)"></div>
+<div class="node" style="transform: rotateY(85deg) rotateX(-30deg) translateZ(220px)"></div>
+<div class="node node-r" style="transform: rotateY(140deg) rotateX(10deg) translateZ(220px)"></div>
+<div class="node" style="transform: rotateY(200deg) rotateX(42deg) translateZ(220px)"></div>
+<div class="node" style="transform: rotateY(250deg) rotateX(-12deg) translateZ(220px)"></div>
+<div class="node node-r" style="transform: rotateY(310deg) rotateX(-40deg) translateZ(220px)"></div>
+<div class="node" style="transform: rotateY(345deg) rotateX(52deg) translateZ(220px)"></div>
+<div class="node" style="transform: rotateY(170deg) rotateX(-55deg) translateZ(220px)"></div>
+</div>
+<div style="position: absolute; inset: -70px; transform-style: preserve-3d; transform: rotateX(76deg)">
+<div style="position: absolute; inset: 0; border-radius: 50%; border: 1px dashed rgba(var(--acc2-rgb),.5)"></div>
+<div class="a-orbit" style="position: absolute; inset: 0; transform-style: preserve-3d">
+<div style="position: absolute; left: -7px; top: 50%; width: 14px; height: 14px; margin-top: -7px; border-radius: 4px; background: var(--acc2s); box-shadow: 0 0 18px 4px rgba(var(--acc2-rgb),.7)"></div>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Avatar -->
+<div class="hero-av" style="position: absolute; left: 50%; top: 119px; width: 362px; margin-left: -181px; transition: transform .5s cubic-bezier(.2,.7,.2,1); transform: perspective(1400px) rotateX({{arx}}deg) rotateY({{ary}}deg)">
+<div aria-hidden="true" style="position: absolute; left: 6%; right: 6%; top: 34%; bottom: 0; border-radius: 50% 50% 0 0; background: radial-gradient(ellipse at 50% 30%, rgba(var(--acc-rgb),.28), rgba(var(--acc-rgb),0) 70%); filter: blur(18px)"></div>
+<div class="a-bob" style="position: relative">
+<img src="/_blob/b128454941c306e6499a58b01f381ae5" alt="3D avatar of Arunjit K — dark hair, beard, black glasses, cream shirt" width="362" height="440" style="display: block; width: 100%; height: auto; -webkit-mask-image: linear-gradient(to bottom, #000 74%, transparent 99%); mask-image: linear-gradient(to bottom, #000 74%, transparent 99%); filter: drop-shadow(0 0 1px rgba(var(--acc-rgb),.55)) drop-shadow(0 30px 40px rgba(var(--shade),.55))">
+</div>
+</div>
+
+<!-- Floating cards -->
+<div aria-hidden="true" style="position: absolute; inset: 0; transform-style: preserve-3d; pointer-events: none; transition: transform .5s cubic-bezier(.2,.7,.2,1); transform: perspective(1400px) rotateX({{rx}}deg) rotateY({{ry}}deg)">
+<div class="hide-md" style="position: absolute; left: -160px; top: 64px; transform: translateZ(120px)">
+<div class="a-float" style="width: 248px; padding: 14px 16px; border-radius: 14px; background: var(--float); border: 1px solid rgba(var(--ink),.12); box-shadow: 0 24px 48px -20px rgba(var(--shade),.8)">
+<div class="lbl" style="font-size: 10px; color: var(--dim)">Detection · T1557</div>
+<div style="font-size: 14px; font-weight: 600; margin-top: 4px">Adversary-in-the-Middle</div>
+<div style="display: flex; align-items: center; gap: 8px; margin-top: 10px; font-size: 12px; color: var(--okt)"><span style="width: 7px; height: 7px; border-radius: 50%; background: var(--okc)"></span>Session revoked · Contained</div>
+</div>
+</div>
+<div class="hide-md" style="position: absolute; right: -150px; top: 168px; transform: translateZ(160px)">
+<div class="a-float" style="animation-delay: -2s; padding: 10px 14px; border-radius: 12px; background: var(--float); border: 1px solid rgba(var(--acc2-rgb),.4); box-shadow: 0 24px 48px -20px rgba(var(--shade),.8); display: flex; align-items: center; gap: 10px">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--acc2t)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"></path><path d="M9 12l2 2 4-4"></path></svg>
+<span class="mono" style="font-size: 12px; color: var(--acc2t)">MITRE ATT&amp;CK mapped</span>
+</div>
+</div>
+<div class="hide-md" style="position: absolute; left: -175px; bottom: -70px; transform: translateZ(90px)">
+<div class="a-float" style="animation-delay: -4s; width: 290px; padding: 14px 16px; border-radius: 14px; background: var(--float); border: 1px solid rgba(var(--acc-rgb),.3); box-shadow: 0 24px 48px -20px rgba(var(--shade),.8)">
+<div style="display: flex; gap: 6px; margin-bottom: 10px"><span style="width: 8px; height: 8px; border-radius: 50%; background: var(--bad)"></span><span style="width: 8px; height: 8px; border-radius: 50%; background: var(--goldc)"></span><span style="width: 8px; height: 8px; border-radius: 50%; background: var(--okc)"></span></div>
+<div class="mono" style="font-size: 12px; line-height: 1.7; color: var(--dim)"><span style="color: var(--acc)">hunt</span> &gt; event_simpleName=ProcessRollup2<br>  | where parent = "outlook.exe"<br>  | stats count by CommandLine</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ═══ TOOL MARQUEE ═══ -->
+<section aria-label="Platforms I work with" style="border-bottom: 1px solid rgba(var(--ink),.06); padding: 26px 0; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent); mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent)">
+<div class="marquee-track disp" style="font-size: 20px; font-weight: 500; color: var(--dim); white-space: nowrap">
+<span>CrowdStrike Falcon</span><span style="color: var(--faint)">/</span><span>SentinelOne</span><span style="color: var(--faint)">/</span><span>Cortex XDR</span><span style="color: var(--faint)">/</span><span>Trellix Helix</span><span style="color: var(--faint)">/</span><span>Taegis XDR</span><span style="color: var(--faint)">/</span><span>Sumo Logic</span><span style="color: var(--faint)">/</span><span>ELK Stack</span><span style="color: var(--faint)">/</span><span>AWS</span><span style="color: var(--faint)">/</span><span>Azure</span><span style="color: var(--faint)">/</span><span>GCP</span><span style="color: var(--faint)">/</span><span>Wiz</span><span style="color: var(--faint)">/</span><span>Wireshark</span><span style="color: var(--faint)">/</span><span>incident.io</span><span style="color: var(--faint)">/</span>
+<span>CrowdStrike Falcon</span><span style="color: var(--faint)">/</span><span>SentinelOne</span><span style="color: var(--faint)">/</span><span>Cortex XDR</span><span style="color: var(--faint)">/</span><span>Trellix Helix</span><span style="color: var(--faint)">/</span><span>Taegis XDR</span><span style="color: var(--faint)">/</span><span>Sumo Logic</span><span style="color: var(--faint)">/</span><span>ELK Stack</span><span style="color: var(--faint)">/</span><span>AWS</span><span style="color: var(--faint)">/</span><span>Azure</span><span style="color: var(--faint)">/</span><span>GCP</span><span style="color: var(--faint)">/</span><span>Wiz</span><span style="color: var(--faint)">/</span><span>Wireshark</span><span style="color: var(--faint)">/</span><span>incident.io</span><span style="color: var(--faint)">/</span>
+</div>
+</section>
+
+<!-- ═══ ABOUT ═══ -->
+<section id="about" style="max-width: 1240px; margin: 0 auto; padding: var(--sec) 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(460px, 100%), 1fr)); gap: 64px; align-items: center">
+<div style="display: flex; justify-content: center; perspective: 1200px; padding: 72px 0 20px">
+<div class="a-sway" aria-hidden="true" style="position: relative; width: 340px; height: 440px; transform-style: preserve-3d">
+<div style="position: absolute; inset: 0; border-radius: 26px; background: linear-gradient(160deg, var(--surf2) 0%, var(--surf) 60%, var(--bg2) 100%); border: 1px solid rgba(var(--acc-rgb),.3); box-shadow: 0 50px 80px -40px rgba(var(--shade),.9), 0 0 0 1px rgba(var(--ink),.03) inset"></div>
+<div style="position: absolute; inset: 0; border-radius: 26px; background-image: linear-gradient(rgba(var(--acc-rgb),.06) 1px, transparent 1px), linear-gradient(90deg, rgba(var(--acc-rgb),.06) 1px, transparent 1px); background-size: 24px 24px"></div>
+<div style="position: absolute; left: 28px; top: 28px; right: 28px; display: flex; justify-content: space-between; align-items: center; transform: translateZ(30px)">
+<span class="lbl" style="font-size: 10px; color: var(--dim)">Operator ID</span>
+<span style="width: 42px; height: 30px; border-radius: 6px; background: linear-gradient(135deg, #C9A86A, #8C6E3A); border: 1px solid rgba(var(--ink),.2)"></span>
+</div>
+<div style="position: absolute; left: 28px; right: 28px; top: 70px; height: 196px; border-radius: 18px; overflow: hidden; background: radial-gradient(ellipse at 50% 85%, rgba(var(--acc-rgb),.32), rgba(var(--acc-rgb),.06) 55%, transparent 75%), var(--surf2); border: 1px solid rgba(var(--acc-rgb),.45); transform: translateZ(22px); box-shadow: inset 0 -30px 40px -20px rgba(var(--shade),.5)">
+<div style="position: absolute; inset: 0; background-image: linear-gradient(rgba(var(--acc-rgb),.1) 1px, transparent 1px), linear-gradient(90deg, rgba(var(--acc-rgb),.1) 1px, transparent 1px); background-size: 18px 18px; -webkit-mask-image: linear-gradient(to top, #000, transparent 80%); mask-image: linear-gradient(to top, #000, transparent 80%)"></div>
+<span class="mono" style="position: absolute; left: 12px; bottom: 10px; font-size: 9px; letter-spacing: .14em; color: var(--dim)">ID · AK-2018</span>
+</div>
+<div style="position: absolute; left: 42px; top: -44px; width: 256px; transform: translateZ(80px); transform-style: preserve-3d">
+<img src="/_blob/b128454941c306e6499a58b01f381ae5" alt="" width="256" height="311" style="display: block; width: 100%; height: auto; -webkit-mask-image: linear-gradient(to bottom, #000 84%, transparent 100%); mask-image: linear-gradient(to bottom, #000 84%, transparent 100%); filter: drop-shadow(0 0 1px rgba(var(--acc-rgb),.6)) drop-shadow(0 24px 30px rgba(var(--shade),.55))">
+</div>
+<div style="position: absolute; left: 28px; right: 28px; bottom: 28px; display: flex; flex-direction: column; gap: 14px; transform: translateZ(45px)">
+<div><div class="disp" style="font-size: 26px; font-weight: 700; line-height: 1.1">Arunjit K</div><div style="font-size: 14px; color: var(--dim); margin-top: 4px">Senior Security Analyst III</div></div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; padding-top: 14px; border-top: 1px solid rgba(var(--ink),.1)">
+<div><div class="lbl" style="font-size: 9px">Base</div><div style="font-size: 13px">Bangalore, IN</div></div>
+<div><div class="lbl" style="font-size: 9px">Since</div><div style="font-size: 13px">2018</div></div>
+</div>
+</div>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 24px">
+<div class="lbl">01 — About</div>
+<h2 class="disp" style="margin: 0; font-size: clamp(32px, 4vw, 48px); line-height: 1.08; font-weight: 600; text-wrap: balance">Calm in the incident. Methodical in the hunt.</h2>
+<p style="margin: 0; font-size: 17px; color: var(--muted); text-wrap: pretty">I'm a security operations specialist who bridges OSINT with proactive hunting to stop sophisticated threats early. My work spans standing up SOC teams, engineering detections, running investigations end to end, and keeping multi-cloud estates on AWS, Azure and GCP in a defensible state.</p>
+<p style="margin: 0; font-size: 17px; color: var(--muted); text-wrap: pretty">Today I'm at Smarsh, where I built the SOC from hiring through playbooks. Before that, I led Trellix's India SOC and ran security operations for Ola.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1px; background: rgba(var(--ink),.08); border: 1px solid rgba(var(--ink),.08); border-radius: 16px; overflow: hidden; margin-top: 8px">
+<div style="background: var(--bg2); padding: 18px 20px"><div class="lbl" style="font-size: 10px">Focus</div><div style="font-size: 15px; margin-top: 4px">Threat hunting · IR · Cloud security</div></div>
+<div style="background: var(--bg2); padding: 18px 20px"><div class="lbl" style="font-size: 10px">Education</div><div style="font-size: 15px; margin-top: 4px">MCA, Amrita Vishwa Vidyapeetham</div></div>
+<div style="background: var(--bg2); padding: 18px 20px"><div class="lbl" style="font-size: 10px">Base</div><div style="font-size: 15px; margin-top: 4px">Electronic City, Bangalore</div></div>
+<div style="background: var(--bg2); padding: 18px 20px"><div class="lbl" style="font-size: 10px">Languages</div><div style="font-size: 15px; margin-top: 4px">English, Malayalam, Hindi, Tamil, Telugu</div></div>
+</div>
+</div>
+</section>
+
+<!-- ═══ EXPERIENCE ═══ -->
+<section id="experience" style="border-top: 1px solid rgba(var(--ink),.06); background: linear-gradient(180deg, var(--bg2) 0%, var(--bg) 100%)">
+<div style="max-width: 1240px; margin: 0 auto; padding: var(--sec) 24px; display: flex; flex-direction: column; gap: 56px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 16px; max-width: 640px">
+<div class="lbl">02 — Experience</div>
+<h2 class="disp" style="margin: 0; font-size: clamp(32px, 4vw, 48px); line-height: 1.08; font-weight: 600">Nearly a decade on the front line of the SOC.</h2>
+</div>
+<p style="margin: 0; max-width: 380px; color: var(--dim); font-size: 15px">From analyst to SOC lead to building a security operations function from scratch.</p>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 16px">
+<article class="card lift" style="padding: var(--cp); display: flex; flex-wrap: wrap; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 10px; flex: 1 1 260px">
+<div style="display: flex; align-items: center; gap: 10px"><span class="a-pulse" style="width: 8px; height: 8px; border-radius: 50%; background: var(--okc)"></span><span class="mono" style="font-size: 13px; color: var(--okt)">2025 — Present</span></div>
+<h3 class="disp" style="margin: 0; font-size: 26px; font-weight: 600; line-height: 1.15">Senior Security Analyst III</h3>
+<div style="font-size: 16px; color: var(--acc); font-weight: 600">Smarsh</div>
+<div style="font-size: 14px; color: var(--dim)">Bangalore, India</div>
+</div>
+<ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 10px; color: var(--text2); font-size: 15px; flex: 3 1 440px; min-width: 0">
+<li>Built a high-performing SOC from the ground up — team formation, hiring, technical interviewing and analyst training.</li>
+<li>Architected the incident response framework: standardized SOPs and automated playbooks for consistent, scalable mitigation.</li>
+<li>Modernized detection with custom security use cases and proactive threat hunts.</li>
+<li>Run complex investigations across the full alert-to-remediation pipeline; mentor analysts to raise detection accuracy and cut MTTR.</li>
+</ul>
+</article>
+
+<article class="card lift" style="padding: var(--cp); display: flex; flex-wrap: wrap; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 10px; flex: 1 1 260px">
+<span class="mono" style="font-size: 13px; color: var(--dim)">Jun 2022 — Jun 2025</span>
+<h3 class="disp" style="margin: 0; font-size: 26px; font-weight: 600; line-height: 1.15">SOC Lead — India</h3>
+<div style="font-size: 16px; color: var(--acc); font-weight: 600">Trellix</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span class="chip" style="font-size: 12px; border-color: rgba(var(--gold-rgb),.35); color: var(--goldt)">2023 Spot Award — MVP</span></div>
+</div>
+<ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 10px; color: var(--text2); font-size: 15px; flex: 3 1 440px; min-width: 0">
+<li>Led the analyst team detecting, investigating and remediating threats across enterprise environments.</li>
+<li>Owned SOC operations end to end — alert triage, incident response, 24/7 shift rotations and work with global teams.</li>
+<li>Maintained cloud security posture across AWS and Azure.</li>
+<li>Deep incident analysis on Trellix EDR, ePO and Helix; phishing analysis with Cofense and manual header review.</li>
+</ul>
+</article>
+
+<article class="card lift" style="padding: var(--cp); display: flex; flex-wrap: wrap; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 10px; flex: 1 1 260px">
+<span class="mono" style="font-size: 13px; color: var(--dim)">Oct 2020 — May 2022</span>
+<h3 class="disp" style="margin: 0; font-size: 26px; font-weight: 600; line-height: 1.15">Security Operations Engineer</h3>
+<div style="font-size: 16px; color: var(--acc); font-weight: 600">ANI Technologies (Ola)</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span class="chip" style="font-size: 12px; border-color: rgba(var(--gold-rgb),.35); color: var(--goldt)">2020 Spot Award</span></div>
+</div>
+<ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 10px; color: var(--text2); font-size: 15px; flex: 3 1 440px; min-width: 0">
+<li>Incident response, threat hunting and forensic investigations across the ride-hailing platform.</li>
+<li>Implemented Sumo Logic SIEM across the organization; monitored with Cortex XDR.</li>
+<li>Supported PCI, RBI, GDPR and vendor security audits.</li>
+<li>Email header and Mbox analysis for insider-threat detection; vulnerability management on AWS and Azure.</li>
+</ul>
+</article>
+
+<article class="card lift" style="padding: var(--cp); display: flex; flex-wrap: wrap; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 10px; flex: 1 1 260px">
+<span class="mono" style="font-size: 13px; color: var(--dim)">Mar 2018 — Sep 2020</span>
+<h3 class="disp" style="margin: 0; font-size: 26px; font-weight: 600; line-height: 1.15">Security Analyst</h3>
+<div style="font-size: 16px; color: var(--acc); font-weight: 600">SISA Information Security</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span class="chip" style="font-size: 12px; border-color: rgba(var(--gold-rgb),.35); color: var(--goldt)">2019 Spot Award</span></div>
+</div>
+<ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 10px; color: var(--text2); font-size: 15px; flex: 3 1 440px; min-width: 0">
+<li>Threat detection and hunting on the ELK stack with real-time log analysis.</li>
+<li>Authored security policies, procedures and standards across governance, risk and compliance.</li>
+<li>Built dashboards, alerts and trend reports with strategic recommendations for senior stakeholders.</li>
+</ul>
+</article>
+</div>
+</div>
+</section>
+
+<!-- ═══ EXPERTISE ═══ -->
+<section id="expertise" style="max-width: 1240px; margin: 0 auto; padding: var(--sec) 24px; display: flex; flex-direction: column; gap: 56px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 16px; max-width: 640px">
+<div class="lbl">03 — Expertise</div>
+<h2 class="disp" style="margin: 0; font-size: clamp(32px, 4vw, 48px); line-height: 1.08; font-weight: 600">Depth across the whole detection-and-response loop.</h2>
+</div>
+<div class="hide-sm" aria-hidden="true" style="width: 200px; height: 200px; display: flex; align-items: center; justify-content: center; perspective: 800px">
+<div class="a-cube" style="position: relative; width: 120px; height: 120px; transform-style: preserve-3d">
+<div class="face" style="transform: translateZ(60px)">HUNT</div>
+<div class="face" style="transform: rotateY(90deg) translateZ(60px)">DETECT</div>
+<div class="face" style="transform: rotateY(180deg) translateZ(60px)">RESPOND</div>
+<div class="face" style="transform: rotateY(-90deg) translateZ(60px)">CONTAIN</div>
+<div class="face" style="transform: rotateX(90deg) translateZ(60px)">HARDEN</div>
+<div class="face" style="transform: rotateX(-90deg) translateZ(60px)">RECOVER</div>
+</div>
+</div>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr)); gap: 24px">
+<div class="card" style="padding: var(--cp); display: flex; flex-direction: column; gap: 22px">
+<div class="lbl" style="color: var(--muted)">Core domains</div>
+<sc-for list="{{domains}}" as="d" hint-placeholder-count="8">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; justify-content: space-between; font-size: 15px"><span>{{d.name}}</span><span class="mono" style="font-size: 12px; color: var(--dim)">{{d.tier}}</span></div>
+<div style="height: 6px; border-radius: 999px; background: rgba(var(--ink),.07); overflow: hidden"><div style="height: 100%; width: {{d.pct}}%; border-radius: 999px; background: {{d.color}}"></div></div>
+</div>
+</sc-for>
+</div>
+
+<div class="card" style="padding: var(--cp); display: flex; flex-direction: column; gap: 22px">
+<div class="lbl" style="color: var(--muted)">Toolkit — {{skillCount}} platforms &amp; skills</div>
+<div role="group" aria-label="Filter skills by category" style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{cats}}" as="c" hint-placeholder-count="9">
+<button type="button" class="{{c.cls}}" aria-pressed="{{c.pressed}}" onClick="{{c.pick}}">{{c.label}}</button>
+</sc-for>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; align-content: flex-start; min-height: 260px">
+<sc-for list="{{chips}}" as="s" hint-placeholder-count="24">
+<span class="chip">{{s}}</span>
+</sc-for>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ═══ WORK ═══ -->
+<section id="work" style="border-top: 1px solid rgba(var(--ink),.06); background: var(--bg2)">
+<div style="max-width: 1240px; margin: 0 auto; padding: var(--sec) 24px; display: flex; flex-direction: column; gap: 56px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 16px; max-width: 640px">
+<div class="lbl">04 — Selected work</div>
+<h2 class="disp" style="margin: 0; font-size: clamp(32px, 4vw, 48px); line-height: 1.08; font-weight: 600">Tools I build for analysts — and for myself.</h2>
+</div>
+<a href="https://github.com/k5ymaker" target="_blank" rel="noopener" class="btn btn-g">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3.1-.4 6.4-1.6 6.4-7A5.4 5.4 0 0 0 20 4.8 5 5 0 0 0 19.9 1S18.7.6 16 2.5a13.4 13.4 0 0 0-7 0C6.3.6 5.1 1 5.1 1A5 5 0 0 0 5 4.8a5.4 5.4 0 0 0-1.5 3.7c0 5.4 3.3 6.6 6.4 7a3.4 3.4 0 0 0-.9 2.6V22"></path></svg>@k5ymaker on GitHub</a>
+</div>
+
+<!-- Featured: ThreatScope -->
+<article class="card tilt" style="padding: 0; overflow: hidden; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr))">
+<div style="padding: var(--cp3); display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center"><span class="lbl" style="color: var(--acc)">Featured</span><span class="chip" style="font-size: 12px">Threat intelligence platform</span></div>
+<h3 class="disp ttl-lg" style="margin: 0; font-size: 40px; font-weight: 700; line-height: 1">ThreatScope</h3>
+<p style="margin: 0; color: var(--muted); font-size: 16px; text-wrap: pretty">A terminal-based threat intelligence platform for analysts, red teamers and threat hunters. Investigate URLs, IPs, domains, file hashes, emails, CVEs and SSL certificates across 20+ intelligence sources from one interactive menu.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span class="chip">Python</span><span class="chip">CLI</span><span class="chip">OSINT</span><span class="chip">20+ sources</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: auto; padding-top: 8px">
+<a href="https://github.com/k5ymaker/threatscope" target="_blank" rel="noopener" class="btn btn-g" style="min-height: 44px">View on GitHub
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg></a>
+</div>
+</div>
+<div aria-hidden="true" style="position: relative; min-height: 340px; perspective: 1000px; display: flex; align-items: center; justify-content: center; background: radial-gradient(circle at 60% 40%, rgba(var(--acc-rgb),.14), transparent 60%); padding: 32px">
+<div style="width: 100%; max-width: 420px; border-radius: 14px; background: var(--term); border: 1px solid rgba(var(--acc-rgb),.3); box-shadow: 0 40px 70px -30px rgba(var(--shade),.9); transform: rotateY(-14deg) rotateX(8deg); overflow: hidden">
+<div style="display: flex; gap: 6px; padding: 12px 14px; border-bottom: 1px solid rgba(var(--ink),.06)"><span style="width: 9px; height: 9px; border-radius: 50%; background: var(--bad)"></span><span style="width: 9px; height: 9px; border-radius: 50%; background: var(--goldc)"></span><span style="width: 9px; height: 9px; border-radius: 50%; background: var(--okc)"></span><span class="mono" style="margin-left: 10px; font-size: 11px; color: var(--dim)">threatscope</span></div>
+<div class="mono" style="padding: 18px 20px; font-size: 13px; line-height: 1.9; color: var(--dim)">
+<div style="color: var(--acc)">› Select investigation type</div>
+<div><span style="color: var(--text)">[1]</span> URL      <span style="color: var(--text)">[2]</span> IP address</div>
+<div><span style="color: var(--text)">[3]</span> Domain   <span style="color: var(--text)">[4]</span> File hash</div>
+<div><span style="color: var(--text)">[5]</span> Email    <span style="color: var(--text)">[6]</span> CVE</div>
+<div><span style="color: var(--text)">[7]</span> SSL certificate</div>
+<div style="margin-top: 6px"><span style="color: var(--okc)">›</span> <span style="display: inline-block; width: 8px; height: 15px; background: var(--acc); vertical-align: middle" class="a-pulse"></span></div>
+</div>
+</div>
+</div>
+</article>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr)); gap: 16px">
+<article class="card tilt" style="padding: var(--cp); display: flex; flex-direction: column; gap: 14px">
+<span class="chip" style="font-size: 12px; align-self: flex-start">Log analysis platform</span>
+<h3 class="disp" style="margin: 0; font-size: 26px; font-weight: 600">ThreatTrace</h3>
+<p style="margin: 0; color: var(--muted); font-size: 15px">Terminal-based log analysis for analysts: ingest varied log sources, detect threats with multiple detection methods, and generate actionable reports.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span class="chip">Python</span><span class="chip">Detection</span><span class="chip">Reporting</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 16px; margin-top: auto; padding-top: 8px; font-size: 14px; font-weight: 600"><a href="https://github.com/k5ymaker/ThreatTrace" target="_blank" rel="noopener">GitHub ↗</a></div>
+</article>
+<article class="card tilt" style="padding: var(--cp); display: flex; flex-direction: column; gap: 14px">
+<span class="chip" style="font-size: 12px; align-self: flex-start">Investment analysis</span>
+<h3 class="disp" style="margin: 0; font-size: 26px; font-weight: 600">FundLens</h3>
+<p style="margin: 0; color: var(--muted); font-size: 15px">Analyze Indian mutual funds, find goal-aligned investments and run projections — built on free public APIs with Next.js 14, TypeScript and Tailwind.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span class="chip">Next.js 14</span><span class="chip">TypeScript</span><span class="chip">Tailwind</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 16px; margin-top: auto; padding-top: 8px; font-size: 14px; font-weight: 600"><a href="https://fundlens.arunjitk.xyz/" target="_blank" rel="noopener">Live app ↗</a><a href="https://github.com/arunjitk/FundLens" target="_blank" rel="noopener">GitHub ↗</a></div>
+</article>
+<article class="card tilt" style="padding: var(--cp); display: flex; flex-direction: column; gap: 14px">
+<span class="chip" style="font-size: 12px; align-self: flex-start">Full-stack web app</span>
+<h3 class="disp" style="margin: 0; font-size: 26px; font-weight: 600">ChittyApp</h3>
+<p style="margin: 0; color: var(--muted); font-size: 15px">Runs a rotating chit fund with a micro-loan system — separate user and admin portals for fund tracking, payments and the full loan lifecycle.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span class="chip">Full-stack</span><span class="chip">Finance</span><span class="chip">Admin portal</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 16px; margin-top: auto; padding-top: 8px; font-size: 14px; font-weight: 600"><a href="https://chitty.arunjitk.xyz/login" target="_blank" rel="noopener">Live app ↗</a><a href="https://github.com/arunjitk/ChittyApp" target="_blank" rel="noopener">GitHub ↗</a></div>
+</article>
+</div>
+
+<!-- Self-hosted -->
+<div style="display: flex; flex-direction: column; gap: 20px; margin-top: 24px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 12px">
+<h3 class="disp" style="margin: 0; font-size: 24px; font-weight: 600">Self-hosted infrastructure</h3>
+<span style="font-size: 14px; color: var(--dim)">Private servers, no third-party dependency, full operational control.</span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 12px">
+<a href="https://webcheck.arunjitk.xyz/" target="_blank" rel="noopener" class="card lift" style="padding: 20px 22px; display: flex; flex-direction: column; gap: 6px; color: var(--text)"><span style="display: flex; justify-content: space-between; align-items: center"><span style="font-weight: 600; font-size: 16px">WebCheck</span><span class="mono" style="display: flex; align-items: center; gap: 6px; font-size: 11px; color: var(--okt)"><span style="width: 6px; height: 6px; border-radius: 50%; background: var(--okc)"></span>ONLINE</span></span><span style="font-size: 14px; color: var(--dim)">On-demand OSINT for any website</span></a>
+<a href="https://research.arunjitk.xyz/" target="_blank" rel="noopener" class="card lift" style="padding: 20px 22px; display: flex; flex-direction: column; gap: 6px; color: var(--text)"><span style="display: flex; justify-content: space-between; align-items: center"><span style="font-weight: 600; font-size: 16px">Research Engine</span><span class="mono" style="display: flex; align-items: center; gap: 6px; font-size: 11px; color: var(--okt)"><span style="width: 6px; height: 6px; border-radius: 50%; background: var(--okc)"></span>ONLINE</span></span><span style="font-size: 14px; color: var(--dim)">Private AI search, built on Perplexica</span></a>
+<a href="https://fileshare.arunjitk.xyz/" target="_blank" rel="noopener" class="card lift" style="padding: 20px 22px; display: flex; flex-direction: column; gap: 6px; color: var(--text)"><span style="display: flex; justify-content: space-between; align-items: center"><span style="font-weight: 600; font-size: 16px">FileShare</span><span class="mono" style="display: flex; align-items: center; gap: 6px; font-size: 11px; color: var(--okt)"><span style="width: 6px; height: 6px; border-radius: 50%; background: var(--okc)"></span>ONLINE</span></span><span style="font-size: 14px; color: var(--dim)">Encrypted transfers up to 10 GB</span></a>
+<a href="https://fileconvert.arunjitk.xyz/" target="_blank" rel="noopener" class="card lift" style="padding: 20px 22px; display: flex; flex-direction: column; gap: 6px; color: var(--text)"><span style="display: flex; justify-content: space-between; align-items: center"><span style="font-weight: 600; font-size: 16px">VERT</span><span class="mono" style="display: flex; align-items: center; gap: 6px; font-size: 11px; color: var(--okt)"><span style="width: 6px; height: 6px; border-radius: 50%; background: var(--okc)"></span>ONLINE</span></span><span style="font-size: 14px; color: var(--dim)">On-device file conversion via WebAssembly</span></a>
+<a href="https://pastebin.arunjitk.xyz/" target="_blank" rel="noopener" class="card lift" style="padding: 20px 22px; display: flex; flex-direction: column; gap: 6px; color: var(--text)"><span style="display: flex; justify-content: space-between; align-items: center"><span style="font-weight: 600; font-size: 16px">Pastefy</span><span class="mono" style="display: flex; align-items: center; gap: 6px; font-size: 11px; color: var(--okt)"><span style="width: 6px; height: 6px; border-radius: 50%; background: var(--okc)"></span>ONLINE</span></span><span style="font-size: 14px; color: var(--dim)">Open-source code and text sharing</span></a>
+<a href="https://tools.arunjitk.xyz/" target="_blank" rel="noopener" class="card lift" style="padding: 20px 22px; display: flex; flex-direction: column; gap: 6px; color: var(--text)"><span style="display: flex; justify-content: space-between; align-items: center"><span style="font-weight: 600; font-size: 16px">OmniTools</span><span class="mono" style="display: flex; align-items: center; gap: 6px; font-size: 11px; color: var(--okt)"><span style="width: 6px; height: 6px; border-radius: 50%; background: var(--okc)"></span>ONLINE</span></span><span style="font-size: 14px; color: var(--dim)">Browser-based utilities, no installs</span></a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ═══ CREDENTIALS ═══ -->
+<section id="credentials" style="border-top: 1px solid rgba(var(--ink),.06)">
+<div style="max-width: 1240px; margin: 0 auto; padding: var(--sec) 24px; display: flex; flex-direction: column; gap: 56px">
+<div style="display: flex; flex-direction: column; gap: 16px; max-width: 640px">
+<div class="lbl">05 — Credentials</div>
+<h2 class="disp" style="margin: 0; font-size: clamp(32px, 4vw, 48px); line-height: 1.08; font-weight: 600">Certified, recognized, still learning.</h2>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr)); gap: 16px">
+<article class="card tilt" style="padding: var(--cp2); display: flex; flex-direction: column; gap: 12px; border-color: rgba(var(--gold-rgb),.25)">
+<div style="display: flex; justify-content: space-between; align-items: center"><span class="mono" style="font-size: 13px; color: var(--goldt)">2023</span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--goldc)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"></circle><path d="M8.5 14L7 22l5-3 5 3-1.5-8"></path></svg></div>
+<h3 class="disp" style="margin: 0; font-size: 22px; font-weight: 600">Spot Award — MVP · Trellix</h3>
+<p style="margin: 0; font-size: 15px; color: var(--muted)">“Contributions to the development of the Cyber Threat Intelligence and Threat Hunting Process based on CTI for SOC.”</p>
+</article>
+<article class="card tilt" style="padding: var(--cp2); display: flex; flex-direction: column; gap: 12px; border-color: rgba(var(--gold-rgb),.25)">
+<div style="display: flex; justify-content: space-between; align-items: center"><span class="mono" style="font-size: 13px; color: var(--goldt)">2020</span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--goldc)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"></circle><path d="M8.5 14L7 22l5-3 5 3-1.5-8"></path></svg></div>
+<h3 class="disp" style="margin: 0; font-size: 22px; font-weight: 600">Spot Award · ANI Technologies (Ola)</h3>
+<p style="margin: 0; font-size: 15px; color: var(--muted)">“Contributions in Incident Response and Process Documentation.”</p>
+</article>
+<article class="card tilt" style="padding: var(--cp2); display: flex; flex-direction: column; gap: 12px; border-color: rgba(var(--gold-rgb),.25)">
+<div style="display: flex; justify-content: space-between; align-items: center"><span class="mono" style="font-size: 13px; color: var(--goldt)">2019</span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--goldc)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"></circle><path d="M8.5 14L7 22l5-3 5 3-1.5-8"></path></svg></div>
+<h3 class="disp" style="margin: 0; font-size: 22px; font-weight: 600">Spot Award · SISA Information Security</h3>
+<p style="margin: 0; font-size: 15px; color: var(--muted)">“Contributions in Effective Threat Hunting and Monitoring Process.”</p>
+</article>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(520px, 100%), 1fr)); gap: 24px; align-items: start">
+<div class="card" style="padding: var(--cp); display: flex; flex-direction: column; gap: 4px">
+<div class="lbl" style="color: var(--muted); margin-bottom: 14px">Certifications · 13</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); column-gap: 28px">
+<div style="display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px solid rgba(var(--ink),.06); font-size: 14px"><span>Digital Forensics Essentials</span><span class="mono" style="font-size: 11px; color: var(--dim); white-space: nowrap">EC-Council</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px solid rgba(var(--ink),.06); font-size: 14px"><span>Operationalizing MITRE ATT&amp;CK</span><span class="mono" style="font-size: 11px; color: var(--dim); white-space: nowrap">AttackIQ</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px solid rgba(var(--ink),.06); font-size: 14px"><span>Open Source Intelligence</span><span class="mono" style="font-size: 11px; color: var(--dim); white-space: nowrap">EC-Council</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px solid rgba(var(--ink),.06); font-size: 14px"><span>Cloud Security Assessment &amp; Response</span><span class="mono" style="font-size: 11px; color: var(--dim); white-space: nowrap">Qualys</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px solid rgba(var(--ink),.06); font-size: 14px"><span>Incident Response for Google Cloud</span><span class="mono" style="font-size: 11px; color: var(--dim); white-space: nowrap">Mandiant</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px solid rgba(var(--ink),.06); font-size: 14px"><span>Cyber Threat Hunting</span><span class="mono" style="font-size: 11px; color: var(--dim); white-space: nowrap">Trellix</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px solid rgba(var(--ink),.06); font-size: 14px"><span>ACTs FIRE-IR: Incident Response</span><span class="mono" style="font-size: 11px; color: var(--dim); white-space: nowrap">Trellix</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px solid rgba(var(--ink),.06); font-size: 14px"><span>Endpoint Security HX for Analyst</span><span class="mono" style="font-size: 11px; color: var(--dim); white-space: nowrap">Trellix</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px solid rgba(var(--ink),.06); font-size: 14px"><span>Endpoint Detection &amp; Response</span><span class="mono" style="font-size: 11px; color: var(--dim); white-space: nowrap">Qualys</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px solid rgba(var(--ink),.06); font-size: 14px"><span>OSINT for Hackers &amp; Pen Testers</span><span class="mono" style="font-size: 11px; color: var(--dim); white-space: nowrap">EC-Council</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px solid rgba(var(--ink),.06); font-size: 14px"><span>Wireshark: Malware &amp; Forensic Analysis</span><span class="mono" style="font-size: 11px; color: var(--dim); white-space: nowrap">LinkedIn Learning</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px solid rgba(var(--ink),.06); font-size: 14px"><span>Microsoft Azure: Security Concepts</span><span class="mono" style="font-size: 11px; color: var(--dim); white-space: nowrap">LinkedIn Learning</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px solid rgba(var(--ink),.06); font-size: 14px"><span>API Security Fundamentals</span><span class="mono" style="font-size: 11px; color: var(--dim); white-space: nowrap">APIsec University</span></div>
+</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 16px">
+<div class="card" style="padding: var(--cp); display: flex; flex-direction: column; gap: 20px">
+<div class="lbl" style="color: var(--muted)">Education</div>
+<div style="display: flex; flex-direction: column; gap: 4px"><div style="display: flex; justify-content: space-between; gap: 12px"><span style="font-weight: 600; font-size: 17px">Master of Computer Applications</span><span class="mono" style="font-size: 13px; color: var(--dim)">2017</span></div><span style="font-size: 14px; color: var(--dim)">Amrita Vishwa Vidyapeetham, Mysore</span></div>
+<div style="display: flex; flex-direction: column; gap: 4px; padding-top: 20px; border-top: 1px solid rgba(var(--ink),.06)"><div style="display: flex; justify-content: space-between; gap: 12px"><span style="font-weight: 600; font-size: 17px">Bachelor of Computer Applications</span><span class="mono" style="font-size: 13px; color: var(--dim)">2015</span></div><span style="font-size: 14px; color: var(--dim)">Amrita Vishwa Vidyapeetham, Mysore</span></div>
+</div>
+<div class="card" style="padding: var(--cp); display: flex; flex-direction: column; gap: 16px; background: linear-gradient(160deg, rgba(var(--acc-rgb),.1), rgba(var(--acc-rgb),.02)); border-color: rgba(var(--acc-rgb),.3)">
+<div style="font-weight: 600; font-size: 18px">Need the full picture?</div>
+<p style="margin: 0; font-size: 15px; color: var(--muted)">My résumé has every role, tool and certification in one page-ready PDF.</p>
+<button type="button" class="btn btn-p" style="align-self: flex-start" onClick="{{openResume}}">Download résumé</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ═══ LABS ═══ -->
+<section id="labs" style="border-top: 1px solid rgba(var(--ink),.06); background: var(--bg2)">
+<div style="max-width: 1240px; margin: 0 auto; padding: var(--sec) 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(480px, 100%), 1fr)); gap: 56px; align-items: center">
+<div style="display: flex; flex-direction: column; gap: 24px">
+<div class="lbl">06 — Labs</div>
+<h2 class="disp" style="margin: 0; font-size: clamp(32px, 4vw, 48px); line-height: 1.08; font-weight: 600">Walk through a real attack, stage by stage.</h2>
+<p style="margin: 0; color: var(--muted); font-size: 17px; max-width: 540px">Interactive incident replays mapped to MITRE ATT&amp;CK — each stage shows what the attacker did, where it could be detected, and how it was contained. Pick a scenario to preview its kill chain.</p>
+<div role="group" aria-label="Choose a simulation" style="display: flex; flex-direction: column; gap: 10px">
+<sc-for list="{{sims}}" as="m" hint-placeholder-count="3">
+<button type="button" class="{{m.cls}}" aria-pressed="{{m.pressed}}" onClick="{{m.pick}}">
+<span class="mono" style="font-size: 12px; color: var(--acc2t)">{{m.code}}</span>
+<span style="display: flex; flex-direction: column; gap: 2px; min-width: 0"><span style="font-weight: 600; font-size: 16px; color: var(--text)">{{m.title}}</span><span style="font-size: 13px; color: var(--dim)">{{m.meta}}</span></span>
+<span class="mono" style="font-size: 12px; color: var(--dim); white-space: nowrap">{{m.count}} stages</span>
+</button>
+</sc-for>
+</div>
+<div class="card" style="padding: 24px; display: flex; flex-direction: column; gap: 16px; border-color: rgba(var(--acc-rgb),.3)">
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span class="chip" style="font-size: 12px">Case {{sim.caseId}}</span><span class="chip" style="font-size: 12px">Actor · {{sim.actor}}</span><span class="chip" style="font-size: 12px">{{sim.tool}}</span></div>
+<p style="margin: 0; font-size: 15px; color: var(--text2)">{{sim.desc}}</p>
+<button type="button" class="btn btn-p" style="align-self: flex-start" onClick="{{launchSim}}">Launch {{sim.code}}
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4v16l13-8z"></path></svg></button>
+</div>
+<div class="card" style="padding: 22px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; border-color: rgba(var(--acc2-rgb),.3)">
+<div style="display: flex; flex-direction: column; gap: 2px"><span style="font-weight: 600">Cyber Security Hub</span><span style="font-size: 14px; color: var(--dim)">My open knowledge base of security notes and research, on Notion.</span></div>
+<button type="button" class="btn btn-g" style="min-height: 44px" onClick="{{openHub}}">Open the hub
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg></button>
+</div>
+</div>
+
+<div style="display: flex; flex-direction: column; align-items: center; gap: 4px">
+<div class="stack-box" aria-hidden="true" style="position: relative; width: 100%; height: 560px; display: flex; align-items: center; justify-content: center; perspective: 1300px">
+<div class="stack-scale" style="position: relative; width: 250px; height: 250px; transform-style: preserve-3d">
+<div style="position: absolute; inset: 0; transform-style: preserve-3d; transform: rotateX(58deg) rotateZ(-38deg) translateZ(-130px)">
+<sc-for list="{{plates}}" as="pl" hint-placeholder-count="8">
+<div style="position: absolute; inset: 0; transform-style: preserve-3d; transition: transform .5s cubic-bezier(.2,.7,.2,1); transform: translateZ({{pl.z}}px)"><div class="plate a-lift" style="animation-delay: {{pl.delay}}s; padding: 14px 16px; font-size: 12px; background: {{pl.bg}}; border: 1px solid {{pl.border}}; color: {{pl.fg}}; box-shadow: {{pl.glow}}; transition: background .4s, border-color .4s, color .4s, box-shadow .4s">{{pl.num}} · {{pl.label}}</div></div>
+</sc-for>
+</div>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px; min-height: 44px; text-align: center">
+<span class="mono" style="font-size: 12px; color: var(--dim)">STAGE {{hlNum}} / {{hlTotal}}</span>
+<span style="font-weight: 600; font-size: 16px">{{hlLabel}}</span>
+<span class="chip" style="font-size: 12px; border-color: {{hlBorder}}">{{hlTactic}}</span>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ═══ PHOTOGRAPHY ═══ -->
+<section id="photography" style="max-width: 1240px; margin: 0 auto; padding: var(--sec) 24px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr)); gap: 48px; align-items: center">
+<div style="display: flex; flex-direction: column; gap: 22px">
+<div class="lbl">07 — Off the clock</div>
+<h2 class="disp" style="margin: 0; font-size: clamp(30px, 3.6vw, 44px); line-height: 1.1; font-weight: 600">Same eye for detail, different lens.</h2>
+<p style="margin: 0; color: var(--muted); font-size: 17px">Landscapes, Theyyam rituals and small wild things from the road. Shot on Sony α6700, Ricoh GR III, DJI Action 4 and Fujifilm X-T100.</p>
+<a href="https://www.instagram.com/whoisarun.visuals/" target="_blank" rel="noopener" class="btn btn-g" style="align-self: flex-start">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><path d="M17.5 6.5h.01"></path></svg>See the gallery on Instagram</a>
+</div>
+<div class="ring3d ring-box" style="position: relative; height: 420px; display: flex; align-items: center; justify-content: center; perspective: 1100px">
+<div aria-hidden="true" style="position: absolute; left: 50%; bottom: 30px; width: 460px; height: 80px; margin-left: -230px; border-radius: 50%; background: radial-gradient(ellipse, rgba(var(--acc-rgb),.22), transparent 70%); filter: blur(10px)"></div>
+<div class="ring-scale" style="position: relative; width: 520px; height: 260px; transform-style: preserve-3d">
+<div style="position: absolute; inset: 0; transform-style: preserve-3d; transform: rotateX(-8deg)">
+<div class="a-spin" style="position: absolute; inset: 0; transform-style: preserve-3d; animation-duration: 42s">
+<sc-for list="{{ring}}" as="r" hint-placeholder-count="8">
+<button type="button" class="rcard" style="transform: rotateY({{r.deg}}deg) translateZ(250px)" aria-label="Open photo: {{r.cap}}" onClick="{{r.open}}"><img src="{{r.src}}" alt="" loading="lazy"></button>
+</sc-for>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px">
+<div role="group" aria-label="Filter photos" style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{gcats}}" as="g" hint-placeholder-count="4">
+<button type="button" class="{{g.cls}}" aria-pressed="{{g.pressed}}" onClick="{{g.pick}}">{{g.label}}</button>
+</sc-for>
+</div>
+<span class="mono" style="font-size: 12px; color: var(--dim)">Click any photo to view full size</span>
+</div>
+
+<div class="bento">
+<sc-for list="{{photos}}" as="p" hint-placeholder-count="15">
+<button type="button" class="{{p.cls}}" aria-label="View photo: {{p.cap}}" onClick="{{p.open}}">
+<img src="{{p.src}}" alt="{{p.alt}}" loading="lazy" decoding="async">
+<span class="cap"><span style="font-size: 15px; font-weight: 600; color: #fff">{{p.cap}}</span><span class="mono" style="font-size: 11px; letter-spacing: .1em; color: #B6C2D6">{{p.catLabel}}</span></span>
+</button>
+</sc-for>
+</div>
+</section>
+
+<!-- ═══ CONTACT ═══ -->
+<section id="contact" style="border-top: 1px solid rgba(var(--ink),.06); position: relative; overflow: hidden">
+<div aria-hidden="true" style="position: absolute; left: 50%; top: 0; width: 1100px; height: 700px; transform: translate(-50%, -45%); background: radial-gradient(ellipse, rgba(var(--acc-rgb),.12), transparent 65%); pointer-events: none"></div>
+<div style="position: relative; max-width: 1240px; margin: 0 auto; padding: var(--sec) 24px; display: flex; flex-direction: column; gap: 56px">
+<div style="display: flex; flex-direction: column; gap: 18px; max-width: 760px">
+<div class="lbl">08 — Contact</div>
+<h2 class="disp" style="margin: 0; font-size: clamp(38px, 5.4vw, 68px); line-height: 1.02; font-weight: 700; text-wrap: balance">Let's secure what you're building.</h2>
+<p style="margin: 0; color: var(--muted); font-size: 18px">Hiring for a security role or need hands-on help with a project? Tell me what you're working on — I usually reply within a day.</p>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(460px, 100%), 1fr)); gap: 24px; align-items: start">
+<div style="display: flex; flex-direction: column; gap: 16px">
+<div class="card" style="padding: var(--cp2); display: flex; flex-direction: column; gap: 12px">
+<span class="lbl" style="color: var(--acc)">For hiring teams</span>
+<p style="margin: 0; font-size: 16px; color: var(--text2)">Senior analyst, SOC lead and threat hunting roles — in India or remote.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px">
+<a href="https://www.linkedin.com/in/arunjitk/" target="_blank" rel="noopener" class="btn btn-g" style="min-height: 44px">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2zM4 2a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"></path></svg>LinkedIn</a>
+<button type="button" class="btn btn-g" style="min-height: 44px" onClick="{{openResume}}">Download résumé</button>
+</div>
+</div>
+<div class="card" style="padding: var(--cp2); display: flex; flex-direction: column; gap: 14px">
+<span class="lbl" style="color: var(--acc2t)">For freelance projects</span>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px; color: var(--text2)">
+<div style="display: flex; gap: 12px; align-items: flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--acc2s)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M20 6L9 17l-5-5"></path></svg>Threat hunting and detection use-case engineering</div>
+<div style="display: flex; gap: 12px; align-items: flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--acc2s)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M20 6L9 17l-5-5"></path></svg>SOC build-out: SOPs, IR playbooks, analyst training</div>
+<div style="display: flex; gap: 12px; align-items: flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--acc2s)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M20 6L9 17l-5-5"></path></svg>Incident investigation and response support</div>
+<div style="display: flex; gap: 12px; align-items: flex-start"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--acc2s)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M20 6L9 17l-5-5"></path></svg>Cloud security posture reviews on AWS, Azure and GCP</div>
+</div>
+</div>
+<div class="card" style="padding: 22px 28px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<div style="display: flex; align-items: center; gap: 12px"><span class="a-pulse" style="width: 10px; height: 10px; border-radius: 50%; background: var(--okc)"></span><div style="display: flex; flex-direction: column"><span style="font-weight: 600">Live chat</span><span style="font-size: 13px; color: var(--dim)">Messages reach me in real time</span></div></div>
+<button type="button" class="btn btn-g" style="min-height: 44px" onClick="{{openChat}}" aria-expanded="{{chatExpanded}}">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"></path></svg>Start chat</button>
+</div>
+</div>
+
+<form class="card" novalidate="" aria-label="Contact form" style="padding: var(--cp); display: flex; flex-direction: column; gap: 18px" onSubmit="{{onSubmit}}">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 8px"><label for="c-name" style="font-size: 14px; font-weight: 500; color: var(--text2)">Name</label><input class="input" id="c-name" name="name" type="text" placeholder="Your name" autocomplete="name" value="{{form.name}}" onChange="{{setFormName}}"></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><label for="c-email" style="font-size: 14px; font-weight: 500; color: var(--text2)">Email</label><input class="input" id="c-email" name="email" type="email" placeholder="you@company.com" autocomplete="email" value="{{form.email}}" onChange="{{setFormEmail}}"></div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px"><label for="c-subject" style="font-size: 14px; font-weight: 500; color: var(--text2)">What's this about?</label><input class="input" id="c-subject" name="subject" type="text" placeholder="Role, project or question" value="{{form.subject}}" onChange="{{setFormSubject}}"></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><label for="c-msg" style="font-size: 14px; font-weight: 500; color: var(--text2)">Message</label><textarea class="input" id="c-msg" name="message" rows="6" placeholder="A few lines about what you need" style="resize: vertical; min-height: 150px" value="{{form.message}}" onChange="{{setFormMessage}}"></textarea></div>
+<sc-if value="{{hasFormErr}}" hint-placeholder-val="{{ false }}"><div class="err" role="alert">{{formErr}}</div></sc-if>
+<button type="button" class="btn btn-p" style="align-self: flex-start" onClick="{{sendForm}}" disabled="{{sending}}">{{sendLabel}}
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"></path></svg></button>
+<sc-if value="{{sent}}" hint-placeholder-val="{{ false }}"><div role="status" style="display: flex; align-items: center; gap: 10px; padding: 14px 16px; border-radius: 12px; background: rgba(var(--ok-rgb),.08); border: 1px solid rgba(var(--ok-rgb),.3); font-size: 14px; color: var(--okt)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg>Thanks, {{sentName}} — your message is on its way. I'll reply by email.</div></sc-if>
+</form>
+</div>
+</div>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer style="border-top: 1px solid rgba(var(--ink),.06)">
+<div style="max-width: 1240px; margin: 0 auto; padding: 32px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; font-size: 14px; color: var(--dim)">
+<span>© 2026 Arunjit K · Bangalore, India</span>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+<a href="https://www.linkedin.com/in/arunjitk/" target="_blank" rel="noopener" style="color: var(--muted)">LinkedIn</a>
+<a href="https://github.com/k5ymaker" target="_blank" rel="noopener" style="color: var(--muted)">GitHub</a>
+<a href="https://www.instagram.com/whoisarun.visuals/" target="_blank" rel="noopener" style="color: var(--muted)">Instagram</a>
+<a href="#top" style="color: var(--muted)">Back to top ↑</a>
+</div>
+</div>
+</footer>
+
+<!-- ═══ RÉSUMÉ DOWNLOAD DIALOG ═══ -->
+<sc-if value="{{resumeOpen}}" hint-placeholder-val="{{ false }}">
+<div class="overlay" onClick="{{closeResume}}"></div>
+<div class="modal" role="dialog" aria-modal="true" aria-labelledby="rm-title" style="top: {{modalTop}}px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px">
+<h3 id="rm-title" class="disp" style="margin: 0; font-size: 22px; font-weight: 600">Download résumé</h3>
+<button type="button" class="iconbtn" aria-label="Close" onClick="{{closeResume}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"></path></svg></button>
+</div>
+<sc-if value="{{leadAsk}}" hint-placeholder-val="{{ true }}">
+<p style="margin: 0; font-size: 15px; color: var(--muted)">Leave your details and the PDF is yours right away.</p>
+<div style="display: flex; flex-direction: column; gap: 8px"><label for="rm-name" style="font-size: 14px; font-weight: 500; color: var(--text2)">Name</label><input class="input" id="rm-name" type="text" placeholder="Your name" autocomplete="name" autoFocus="{{ true }}" value="{{lead.name}}" onChange="{{setLeadName}}"></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><label for="rm-email" style="font-size: 14px; font-weight: 500; color: var(--text2)">Work email</label><input class="input" id="rm-email" type="email" placeholder="you@company.com" autocomplete="email" value="{{lead.email}}" onChange="{{setLeadEmail}}"></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><label for="rm-phone" style="font-size: 14px; font-weight: 500; color: var(--text2)">Phone <span style="color: var(--dim); font-weight: 400">(optional)</span></label><input class="input" id="rm-phone" type="tel" placeholder="+91 98765 43210" autocomplete="tel" value="{{lead.phone}}" onChange="{{setLeadPhone}}"></div>
+<sc-if value="{{hasLeadErr}}" hint-placeholder-val="{{ false }}"><div class="err" role="alert">{{leadErr}}</div></sc-if>
+<button type="button" class="btn btn-p" onClick="{{submitLead}}">Get the résumé
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"></path></svg></button>
+</sc-if>
+<sc-if value="{{leadDone}}" hint-placeholder-val="{{ false }}">
+<div role="status" style="display: flex; flex-direction: column; gap: 14px; align-items: flex-start">
+<span style="width: 52px; height: 52px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: rgba(var(--ok-rgb),.12); border: 1px solid rgba(var(--ok-rgb),.4); color: var(--okc)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg></span>
+<p style="margin: 0; font-size: 16px; color: var(--text)">Thanks, {{leadFirst}} — your download is ready.</p>
+<div style="display: flex; align-items: center; gap: 12px; width: 100%; padding: 14px 16px; border-radius: 12px; background: rgba(var(--ink),.03); border: 1px solid rgba(var(--ink),.08)">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--acc)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"></path><path d="M14 3v6h6"></path></svg>
+<span style="display: flex; flex-direction: column"><span style="font-size: 14px; font-weight: 600">Arunjit.K-Resume-2026.pdf</span><span class="mono" style="font-size: 11px; color: var(--dim)">PDF document</span></span>
+</div>
+<a class="btn btn-p" href="/ResumePDF/Arunjit.K-Resume-2026.pdf" download="Arunjit.K-Resume-2026.pdf" target="_blank" rel="noopener">Download PDF</a>
+</div>
+</sc-if>
+</div>
+</sc-if>
+
+<!-- ═══ LIVE CHAT PANEL ═══ -->
+<sc-if value="{{chatOpen}}" hint-placeholder-val="{{ false }}">
+<div class="chatpanel" role="dialog" aria-label="Live chat with Arunjit K" style="top: {{chatTop}}px; right: {{chatRight}}px">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 12px 12px 18px; border-bottom: 1px solid rgba(var(--ink),.08)">
+<div style="display: flex; align-items: center; gap: 12px">
+<span class="disp" style="position: relative; width: 38px; height: 38px; border-radius: 10px; display: flex; align-items: center; justify-content: center; background: var(--surf2); border: 1px solid rgba(var(--acc-rgb),.45); color: var(--acc); font-weight: 700; font-size: 14px">AK<span style="position: absolute; right: -3px; bottom: -3px; width: 11px; height: 11px; border-radius: 50%; background: var(--okc); border: 2px solid var(--surf)"></span></span>
+<span style="display: flex; flex-direction: column; line-height: 1.3"><span style="font-weight: 600; font-size: 15px">Arunjit K</span><span style="font-size: 12px; color: var(--dim)">Live chat · online</span></span>
+</div>
+<button type="button" class="iconbtn" aria-label="Close chat" onClick="{{closeChat}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"></path></svg></button>
+</div>
+<div aria-live="polite" style="flex: 1; min-height: 0; overflow-y: auto; padding: 18px; display: flex; flex-direction: column-reverse; gap: 10px">
+<sc-if value="{{typing}}" hint-placeholder-val="{{ false }}"><div class="bub bub-them" style="color: var(--dim); font-style: italic">Arunjit is typing…</div></sc-if>
+<sc-for list="{{chatRev}}" as="m" hint-placeholder-count="2">
+<div class="{{m.cls}}">{{m.text}}</div>
+</sc-for>
+</div>
+<div style="display: flex; gap: 8px; padding: 12px; border-top: 1px solid rgba(var(--ink),.08)">
+<label for="chat-input" class="sr">Message</label>
+<input class="input" id="chat-input" type="text" placeholder="Type a message…" autocomplete="off" autoFocus="{{ true }}" value="{{draft}}" onChange="{{setDraft}}" onKeyDown="{{chatKey}}" style="min-height: 44px; padding: 10px 14px">
+<button type="button" class="iconbtn iconbtn-p" aria-label="Send message" onClick="{{sendChat}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"></path></svg></button>
+</div>
+</div>
+</sc-if>
+
+<!-- ═══ LAB ACCESS DIALOG ═══ -->
+<sc-if value="{{accOpen}}" hint-placeholder-val="{{ false }}">
+<div class="overlay" onClick="{{accClose}}"></div>
+<div class="modal" role="dialog" aria-modal="true" aria-labelledby="acc-title" style="top: {{accTop}}px">
+<div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 12px">
+<div style="display: flex; flex-direction: column; gap: 4px"><span class="lbl" style="font-size: 11px; color: var(--acc2t)">{{accKicker}}</span><h3 id="acc-title" class="disp" style="margin: 0; font-size: 22px; font-weight: 600; line-height: 1.2">{{accTitle}}</h3></div>
+<button type="button" class="iconbtn" aria-label="Close" onClick="{{accClose}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"></path></svg></button>
+</div>
+<sc-if value="{{accForm}}" hint-placeholder-val="{{ true }}">
+<p style="margin: 0; font-size: 15px; color: var(--muted)">{{accIntro}}</p>
+<div style="display: flex; flex-direction: column; gap: 8px"><label for="acc-name" style="font-size: 14px; font-weight: 500; color: var(--text2)">Name</label><input class="input" id="acc-name" type="text" placeholder="Your name" autocomplete="name" autoFocus="{{ true }}" value="{{accf.name}}" onChange="{{setAccName}}"></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><label for="acc-email" style="font-size: 14px; font-weight: 500; color: var(--text2)">Email</label><input class="input" id="acc-email" type="email" placeholder="you@company.com" autocomplete="email" value="{{accf.email}}" onChange="{{setAccEmail}}"></div>
+<sc-if value="{{hasAccErr}}" hint-placeholder-val="{{ false }}"><div class="err" role="alert">{{accErr}}</div></sc-if>
+<button type="button" class="btn btn-p" onClick="{{accSubmit}}" disabled="{{accChecking}}">{{accBtn}}</button>
+</sc-if>
+<sc-if value="{{accGranted}}" hint-placeholder-val="{{ false }}">
+<div role="status" style="display: flex; flex-direction: column; gap: 14px; align-items: flex-start">
+<span style="width: 52px; height: 52px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: rgba(var(--ok-rgb),.12); border: 1px solid rgba(var(--ok-rgb),.4); color: var(--okc)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg></span>
+<p style="margin: 0; font-size: 16px; color: var(--text)">Access granted{{accGreet}}.</p>
+<p style="margin: 0; font-size: 14px; color: var(--dim)">{{accNote}}</p>
+<a class="btn btn-p" href="{{accUrl}}" target="_blank" rel="noopener noreferrer" onClick="{{accClose}}">{{accCta}}
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg></a>
+</div>
+</sc-if>
+</div>
+</sc-if>
+
+<!-- ═══ PHOTO LIGHTBOX ═══ -->
+<sc-if value="{{lbOpen}}" hint-placeholder-val="{{ false }}">
+<div class="overlay" style="background: rgba(2,4,8,.9)" onClick="{{lbClose}}"></div>
+<div class="lightbox theme-dark" role="dialog" aria-modal="true" aria-label="Photo viewer" style="top: {{lbTop}}px" onKeyDown="{{lbKey}}">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px">
+<span class="mono" style="font-size: 12px; color: var(--muted)">{{lbPos}} / {{lbTotal}}</span>
+<button type="button" class="iconbtn" aria-label="Close photo viewer" autoFocus="{{ true }}" onClick="{{lbClose}}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"></path></svg></button>
+</div>
+<div style="position: relative; display: flex; align-items: center; justify-content: center; border-radius: 16px; overflow: hidden; background: #000; border: 1px solid rgba(var(--ink),.08)">
+<img src="{{lb.src}}" alt="{{lb.alt}}" style="display: block; max-width: 100%; max-height: min(76vh, 780px); object-fit: contain">
+<button type="button" class="lbnav" style="left: 14px" aria-label="Previous photo" onClick="{{lbPrev}}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg></button>
+<button type="button" class="lbnav" style="right: 14px" aria-label="Next photo" onClick="{{lbNext}}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"></path></svg></button>
+</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 12px">
+<div style="display: flex; flex-direction: column; gap: 2px"><span class="disp" style="font-size: 20px; font-weight: 600">{{lb.cap}}</span><span style="font-size: 14px; color: var(--muted)">{{lb.alt}}</span></div>
+<span class="mono" style="font-size: 12px; color: var(--dim)">← → to browse · Esc to close</span>
+</div>
+</div>
+</sc-if>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["dark","light"],"default":"dark","section":"Theme"},"motion":{"editor":"boolean","default":true,"section":"Motion"},"$preview":{"width":1440,"height":10700}}'>
+class Component extends DCLogic {
+  constructor(...args) {
+    super(...args);
+    this.state = {
+      rx: 0, ry: 0, cat: 'all', theme: null, navOpen: false,
+      form: { name: '', email: '', subject: '', message: '' }, formErr: '', sending: false, sent: false, sentName: '',
+      resumeOpen: false, lead: { name: '', email: '', phone: '' }, leadErr: '', leadDone: false, modalTop: 120,
+      chatOpen: false, chat: [], draft: '', typing: false, chatTop: 24, chatRight: 24,
+      gcat: 'all', lbId: null, lbTop: 120,
+      sim: 'aitm', hl: 0,
+      acc: null, accTop: 120, accf: { name: '', email: '' }, accErr: '', accChecking: false, cleared: false, accWho: ''
+    };
+    this.timers = [];
+    try {
+      const saved = window.localStorage.getItem('ak-theme');
+      if (saved === 'light' || saved === 'dark') this.state.theme = saved;
+    } catch (e) {}
+  }
+  simData() {
+    return {
+      aitm: {
+        code: 'SIM-01', title: 'AiTM phishing & BEC', meta: 'Evilginx2 · MFA bypass · session hijack',
+        caseId: 'IR-2024-0612', actor: 'APT-FIN11', tool: 'Evilginx2',
+        desc: 'An Adversary-in-the-Middle phishing campaign against Microsoft 365 — MFA bypass, session hijacking and business email compromise, then containment.',
+        url: 'https://arunjitk.org/attack-sim.html',
+        stages: [['Infrastructure Setup', 'Resource Development'], ['Phishing Delivery', 'Initial Access'], ['AiTM Proxy Intercept', 'Credential Access'], ['Session Hijack', 'Credential Access'], ['OAuth Persistence', 'Persistence'], ['Business Email Compromise', 'Collection'], ['Data Exfiltration', 'Exfiltration'], ['Containment', 'Incident Response']]
+      },
+      malware: {
+        code: 'SIM-02', title: 'Malware lifecycle', meta: 'AsyncRAT · TA505 · finance endpoint',
+        caseId: 'IR-2024-0847', actor: 'TA505', tool: 'AsyncRAT',
+        desc: 'A spearphishing attachment drops AsyncRAT on a finance workstation — from first execution to network-wide compromise and containment.',
+        url: 'https://arunjitk.org/malware-simulation.html',
+        stages: [['Initial Delivery', 'Initial Access'], ['Execution', 'Execution'], ['Defense Evasion', 'Defense Evasion'], ['Persistence', 'Persistence'], ['Command & Control', 'Command and Control'], ['Discovery', 'Discovery'], ['Credential Access', 'Credential Access'], ['Lateral Movement', 'Lateral Movement'], ['Exfiltration', 'Exfiltration'], ['Containment', 'Incident Response']]
+      },
+      ransomware: {
+        code: 'SIM-03', title: 'Ransomware — LockBit 3.0', meta: 'Exposed RDP · double extortion · 23 hosts',
+        caseId: 'IR-2025-1203', actor: 'LockBit affiliate', tool: 'LockBit 3.0',
+        desc: 'A LockBit affiliate playbook — brute-forced RDP to data theft, shadow-copy deletion, encryption and a ransom note, then IR containment.',
+        url: 'https://arunjitk.org/ransomware-simulation.html',
+        stages: [['Initial Access', 'Initial Access'], ['Execution', 'Execution'], ['Defense Evasion', 'Defense Evasion'], ['Persistence', 'Persistence'], ['Credential Access', 'Credential Access'], ['Internal Recon', 'Discovery'], ['Lateral Movement', 'Lateral Movement'], ['Data Exfiltration', 'Exfiltration'], ['Inhibit Recovery', 'Impact'], ['Encryption', 'Impact'], ['Ransom Demand', 'Impact'], ['Containment / IR', 'Incident Response']]
+      }
+    };
+  }
+  componentDidMount() {
+    this.iv = setInterval(() => {
+      if ((this.props.motion ?? true) === false) return;
+      if (typeof document !== 'undefined' && document.hidden) return;
+      const n = this.simData()[this.state.sim || 'aitm'].stages.length;
+      this.setState((p) => ({ hl: ((p.hl || 0) + 1) % n }));
+    }, 1800);
+  }
+  componentWillUnmount() {
+    (this.timers || []).forEach((t) => clearTimeout(t));
+    if (this.iv) clearInterval(this.iv);
+  }
+  later(fn, ms) {
+    this.timers.push(setTimeout(fn, ms));
+  }
+  renderVals() {
+    const s = this.state || {};
+    const motion = this.props.motion ?? true;
+    const theme = s.theme || (this.props.theme === 'light' ? 'light' : 'dark');
+    const groups = {
+      core: ['Threat Hunting', 'Incident Response', 'Digital Forensics', 'OSINT', 'Log Analysis', 'Packet Inspection', 'Network Security', 'Cloud Security Monitoring', 'Vulnerability Assessment', 'Email Header Analysis', 'Email Security & Mbox', 'Fraud Investigation', 'CAN Log Analysis', 'EV Telemetry Analysis'],
+      siem: ['CrowdStrike Falcon', 'SecureWorks Taegis XDR', 'Trellix Helix', 'Sumo Logic', 'ELK Stack', 'QRadar', 'OSSIM'],
+      edr: ['SentinelOne', 'Cortex XDR', 'Trellix EDR', 'Trellix ePO', 'Trellix IPS', 'Trellix DLP', 'FireEye DoD'],
+      cloud: ['AWS', 'Azure', 'GCP', 'AWS GuardDuty', 'Azure Defender', 'Azure Security Center', 'GCP Admin Center', 'Wiz', 'Palo Alto SaaS Security'],
+      soar: ['incident.io', 'Swimlane', 'DFIR-IRIS'],
+      tools: ['Wireshark', 'Nmap', 'Tenable / Nessus', 'Qualys', 'Flare', 'SpyCloud', 'CloudSEK XVigil', 'BitSight', 'HackerOne', 'Trufflehog', 'KnowBe4', 'Datadog', 'Forcepoint DLP', 'Trellix Web Gateway', 'DNS Recon', 'Malware Analysis'],
+      devops: ['Docker', 'GitLab', 'Artifactory', 'ServiceNow', 'Jira', 'Confluence', 'Kibana', 'Axonius', 'New Relic'],
+      code: ['Python', 'C#', 'C++', 'Java', 'Linux', 'Windows', 'macOS'],
+      ai: ['Claude', 'ChatGPT', 'Gemini', 'DeepSeek', 'Meta Llama 3', 'Dolphin LLM', 'Prompt Engineering']
+    };
+    const labels = [['all', 'All'], ['core', 'Core ops'], ['siem', 'SIEM / XDR'], ['edr', 'EDR'], ['cloud', 'Cloud'], ['soar', 'SOAR'], ['tools', 'Tools'], ['devops', 'DevOps'], ['code', 'Code & OS'], ['ai', 'AI / LLM']];
+    const all = Object.keys(groups).reduce((acc, k) => acc.concat(groups[k]), []);
+    const cat = s.cat || 'all';
+    const cats = labels.map(([id, label]) => ({
+      label,
+      cls: id === cat ? 'tab tab-on' : 'tab',
+      pressed: id === cat ? 'true' : 'false',
+      pick: () => this.setState({ cat: id })
+    }));
+    const domains = [
+      { name: 'Threat hunting', pct: 95, tier: 'EXPERT', color: 'var(--acc)' },
+      { name: 'Incident response', pct: 92, tier: 'EXPERT', color: 'var(--acc)' },
+      { name: 'SIEM / XDR', pct: 90, tier: 'EXPERT', color: 'var(--acc)' },
+      { name: 'EDR / endpoint', pct: 88, tier: 'EXPERT', color: 'var(--acc)' },
+      { name: 'Cloud security', pct: 85, tier: 'ADVANCED', color: 'var(--acc-mid)' },
+      { name: 'Digital forensics', pct: 82, tier: 'ADVANCED', color: 'var(--acc-mid)' },
+      { name: 'Network security', pct: 80, tier: 'ADVANCED', color: 'var(--acc-mid)' },
+      { name: 'SOAR / automation', pct: 72, tier: 'PROFICIENT', color: 'var(--acc2s)' }
+    ];
+    const PHOTOS = [
+      { id: '01', src: '/_blob/320e9c7f03e07b68ffadef32dca29402', cap: 'Storm light', alt: 'Sunset breaking through towering storm clouds', cat: 'land', size: 'big' },
+      { id: '02', src: '/_blob/69fc279a74f5f34ed47a294df3897bf3', cap: 'Where the wild things are', alt: 'A figure in a white raincoat walking a forest trail after rain', cat: 'nature', size: 'tall' },
+      { id: '03', src: '/_blob/cd8354e3de1f07b3b8cf846b5386dfce', cap: 'Forest road', alt: 'A winding road disappearing into dense forest', cat: 'land', size: '' },
+      { id: '04', src: '/_blob/0f4f5656a886e631ff591d3e31fbe3b8', cap: 'Under the peak', alt: 'A tiled-roof cottage and pool beneath a pointed green mountain', cat: 'land', size: '' },
+      { id: '05', src: '/_blob/71274e9ab3437126ddd69dd4f88d831e', cap: 'Above the clouds', alt: 'Mist rolling over a bright green hilltop', cat: 'land', size: '' },
+      { id: '06', src: '/_blob/00be6042b95d495370202447ab1e38ef', cap: 'Reef', alt: 'Coral and small fish in clear, shallow water', cat: 'nature', size: 'wide' },
+      { id: '07', src: '/_blob/1e7280ea3159adc3125f13d74f333952', cap: 'Theyyam — fire', alt: 'A Theyyam performer in a vast red headdress, flanked by flaming torches', cat: 'theyyam', size: 'tall' },
+      { id: '08', src: '/_blob/3831b2af51618a9d6745959d2dc3f2d1', cap: 'Theyyam — sparks', alt: 'A Theyyam performer dancing through sparks at dusk before a shrine', cat: 'theyyam', size: '' },
+      { id: '09', src: '/_blob/c653f53f62c19b02e9a5f1e7c61b9234', cap: 'Getting ready', alt: 'Face paint being applied to a Theyyam performer before the ritual', cat: 'theyyam', size: '' },
+      { id: '010', src: '/_blob/709c91ab78b7a5943ae3e8d0ce4bbe08', cap: 'The gaze', alt: 'Close portrait of a Theyyam performer in full face paint and silver ornaments', cat: 'theyyam', size: '' },
+      { id: '011', src: '/_blob/0cf01eab18a488c278a7701f0900faff', cap: 'The crown', alt: 'A Theyyam performer beneath a towering circular red headdress', cat: 'theyyam', size: 'tall' },
+      { id: '012', src: '/_blob/8c8565973cb6e6e7cc69be72fc32a853', cap: 'Last light on the shore', alt: 'Rocky shoreline and waves under a dramatic sunset sky', cat: 'land', size: 'wide' },
+      { id: '013', src: '/_blob/10f4ae524c167d9d7f8dd963fb128c40', cap: 'Watching the surf', alt: 'Two people embracing on the rocks as waves crash at sunset', cat: 'land', size: 'wide' },
+      { id: '014', src: '/_blob/c648ea4b562626f73a8073ade5fb284f', cap: 'Backwater sunrise', alt: 'A lone boat cutting across still backwaters under an orange sky', cat: 'land', size: '' },
+      { id: '015', src: '/_blob/ebbc2d3ebbca07e72f0f83841fc9de06', cap: 'Dragonfly', alt: 'Macro of a dragonfly resting on a rope', cat: 'nature', size: '' }
+    ];
+    const CAT_LABEL = { land: 'LANDSCAPE', theyyam: 'THEYYAM', nature: 'NATURE' };
+    const gcat = s.gcat || 'all';
+    const shown = gcat === 'all' ? PHOTOS : PHOTOS.filter((p) => p.cat === gcat);
+    const openPhoto = (id) => (e) => {
+      const el = e.currentTarget;
+      const b = el.getBoundingClientRect();
+      const root = el.closest('[data-root]');
+      const r = root ? root.getBoundingClientRect() : { top: 0 };
+      this.setState({ lbId: id, lbTop: Math.max(24, b.top - r.top - 180) });
+    };
+    const lbList = shown.some((p) => p.id === s.lbId) ? shown : PHOTOS;
+    const lbIdx = Math.max(0, lbList.findIndex((p) => p.id === s.lbId));
+    const step = (d) => () => {
+      const st = this.state;
+      const cur = (st.gcat || 'all') === 'all' ? PHOTOS : PHOTOS.filter((p) => p.cat === st.gcat);
+      const list = cur.some((p) => p.id === st.lbId) ? cur : PHOTOS;
+      const i = list.findIndex((p) => p.id === st.lbId);
+      this.setState({ lbId: list[(i + d + list.length) % list.length].id });
+    };
+    const ringIds = ['01', '07', '03', '010', '02', '08', '05', '011'];
+    const SIMS = this.simData();
+    const simId = s.sim || 'aitm';
+    const sim = SIMS[simId];
+    const nSt = sim.stages.length;
+    const hl = (s.hl || 0) % nSt;
+    const STAGE_COLORS = ['155,140,255', '127,168,255', '79,209,255', '255,200,87', '255,138,91', '255,107,107'];
+    const stageRgb = (i) => (i === nSt - 1 ? '59,232,160' : STAGE_COLORS[Math.min(5, Math.floor((i / Math.max(1, nSt - 2)) * 5))]);
+    const spacing = 300 / (nSt - 1);
+    const HUB_URL = 'https://arunjitkcom.notion.site/Cyber-Security-Hub-c9062a39de4d4029b4637b81fcf939e6?source=copy_link';
+    const accSim = SIMS[s.accSim || simId];
+    const isHub = s.acc === 'hub';
+    const field = (group, key) => (e) => {
+      const v = e.target.value;
+      this.setState((p) => {
+        const next = Object.assign({}, p[group]);
+        next[key] = v;
+        const out = { formErr: '', leadErr: '', accErr: '' };
+        out[group] = next;
+        return out;
+      });
+    };
+    const emailOk = (v) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test((v || '').trim());
+    const anchor = (e) => {
+      const el = e.currentTarget;
+      const b = el.getBoundingClientRect();
+      const root = el.closest('[data-root]');
+      const r = root ? root.getBoundingClientRect() : { top: 0, right: b.right };
+      return { y: b.top - r.top, right: r.right - b.right };
+    };
+    const sendChat = () => {
+      const t = (this.state.draft || '').trim();
+      if (!t) return;
+      const first = !(this.state.chat || []).some((m) => m.from === 'me');
+      this.setState((p) => ({ chat: (p.chat || []).concat([{ from: 'me', text: t }]), draft: '' }));
+      if (first) {
+        this.later(() => this.setState({ typing: true }), 500);
+        this.later(() => this.setState((p) => ({ typing: false, chat: (p.chat || []).concat([{ from: 'them', text: 'Thanks for reaching out! I’ve got your message and will reply here shortly.' }]) })), 1900);
+      }
+    };
+    return {
+      rootCls: 'theme-' + theme + (motion ? '' : ' still'),
+      navOpen: !!s.navOpen,
+      navClosed: !s.navOpen,
+      navExpanded: s.navOpen ? 'true' : 'false',
+      navLabel: s.navOpen ? 'Close menu' : 'Open menu',
+      toggleNav: () => this.setState((p) => ({ navOpen: !p.navOpen })),
+      closeNav: () => this.setState({ navOpen: false }),
+      isDark: theme === 'dark',
+      isLight: theme === 'light',
+      themeLabel: theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode',
+      toggleTheme: () => {
+        const next = theme === 'dark' ? 'light' : 'dark';
+        this.setState({ theme: next });
+        try { window.localStorage.setItem('ak-theme', next); } catch (e) {}
+      },
+      rx: s.rx || 0,
+      ry: s.ry || 0,
+      arx: +((s.rx || 0) * 0.45).toFixed(2),
+      ary: +((s.ry || 0) * 0.55).toFixed(2),
+      onMove: (e) => {
+        const r = e.currentTarget.getBoundingClientRect();
+        const x = (e.clientX - r.left) / r.width - 0.5;
+        const y = (e.clientY - r.top) / r.height - 0.5;
+        this.setState({ rx: +(-y * 16).toFixed(2), ry: +(x * 22).toFixed(2) });
+      },
+      onLeave: () => this.setState({ rx: 0, ry: 0 }),
+      onSubmit: (e) => { e.preventDefault(); },
+      form: s.form || {},
+      setFormName: field('form', 'name'),
+      setFormEmail: field('form', 'email'),
+      setFormSubject: field('form', 'subject'),
+      setFormMessage: field('form', 'message'),
+      formErr: s.formErr || '',
+      hasFormErr: !!s.formErr,
+      sending: !!s.sending,
+      sendLabel: s.sending ? 'Sending…' : 'Send message',
+      sent: !!s.sent,
+      sentName: s.sentName || 'there',
+      sendForm: () => {
+        const f = this.state.form || {};
+        if (!(f.name || '').trim() || !(f.message || '').trim()) { this.setState({ formErr: 'Please add your name and a message.' }); return; }
+        if (!emailOk(f.email)) { this.setState({ formErr: 'Please enter a valid email address so I can reply.' }); return; }
+        this.setState({ sending: true, formErr: '', sent: false });
+        this.later(() => this.setState({ sending: false, sent: true, sentName: f.name.trim().split(/\s+/)[0], form: { name: '', email: '', subject: '', message: '' } }), 900);
+      },
+
+      resumeOpen: !!s.resumeOpen,
+      modalTop: s.modalTop || 120,
+      lead: s.lead || {},
+      setLeadName: field('lead', 'name'),
+      setLeadEmail: field('lead', 'email'),
+      setLeadPhone: field('lead', 'phone'),
+      leadErr: s.leadErr || '',
+      hasLeadErr: !!s.leadErr,
+      leadAsk: !s.leadDone,
+      leadDone: !!s.leadDone,
+      leadFirst: ((s.lead && s.lead.name) || '').trim().split(/\s+/)[0] || 'there',
+      openResume: (e) => {
+        const p = anchor(e);
+        this.setState({ resumeOpen: true, modalTop: Math.max(24, p.y - 160), leadErr: '' });
+      },
+      closeResume: () => this.setState({ resumeOpen: false }),
+      submitLead: () => {
+        const l = this.state.lead || {};
+        if (!(l.name || '').trim()) { this.setState({ leadErr: 'Please add your name.' }); return; }
+        if (!emailOk(l.email)) { this.setState({ leadErr: 'Please enter a valid email address.' }); return; }
+        this.setState({ leadDone: true, leadErr: '' });
+      },
+
+      sims: Object.keys(SIMS).map((id) => ({
+        code: SIMS[id].code, title: SIMS[id].title, meta: SIMS[id].meta, count: SIMS[id].stages.length,
+        cls: id === simId ? 'simcard simcard-on' : 'simcard',
+        pressed: id === simId ? 'true' : 'false',
+        pick: () => this.setState({ sim: id, hl: 0 })
+      })),
+      sim: sim,
+      plates: sim.stages.map((st, i) => {
+        const rgb = stageRgb(i);
+        const on = i === hl;
+        return {
+          num: String(i + 1).padStart(2, '0'),
+          label: st[0],
+          z: Math.round(i * spacing + (on ? 34 : 0)),
+          delay: (-i * 0.35).toFixed(2),
+          bg: 'rgba(' + rgb + ',' + (on ? '.24' : '.06') + ')',
+          border: 'rgba(' + rgb + ',' + (on ? '1' : '.42') + ')',
+          fg: on ? 'var(--text)' : 'rgba(' + rgb + ',.75)',
+          glow: on ? '0 0 60px rgba(' + rgb + ',.45)' : 'none'
+        };
+      }),
+      hlNum: String(hl + 1).padStart(2, '0'),
+      hlTotal: String(nSt).padStart(2, '0'),
+      hlLabel: sim.stages[hl][0],
+      hlTactic: sim.stages[hl][1],
+      hlBorder: 'rgba(' + stageRgb(hl) + ',.6)',
+      launchSim: (e) => {
+        const p = anchor(e);
+        this.setState({ acc: 'sim', accSim: this.state.sim || 'aitm', accTop: Math.max(24, p.y - 200), accErr: '' });
+      },
+      openHub: (e) => {
+        const p = anchor(e);
+        this.setState({ acc: 'hub', accTop: Math.max(24, p.y - 200), accErr: '' });
+      },
+      accOpen: !!s.acc,
+      accTop: s.accTop || 120,
+      accKicker: isHub ? 'Knowledge base' : accSim.code + ' · ' + accSim.stages.length + ' stages',
+      accTitle: isHub ? 'Cyber Security Hub' : accSim.title,
+      accIntro: isHub ? 'Enter your name and email to open my security notes and research on Notion.' : 'Enter your name and email to open the incident replay console.',
+      accf: s.accf || {},
+      setAccName: field('accf', 'name'),
+      setAccEmail: field('accf', 'email'),
+      accErr: s.accErr || '',
+      hasAccErr: !!s.accErr,
+      accChecking: !!s.accChecking,
+      accBtn: s.accChecking ? 'Verifying…' : (isHub ? 'Get access' : 'Get access & launch'),
+      accForm: !s.cleared,
+      accGranted: !!s.cleared,
+      accGreet: s.accWho ? ', ' + s.accWho : '',
+      accNote: isHub ? 'The hub opens on Notion in a new tab.' : 'The simulation opens in a new tab. Use the arrow keys or Autoplay to step through each stage.',
+      accUrl: isHub ? HUB_URL : accSim.url,
+      accCta: isHub ? 'Open the hub' : 'Open ' + accSim.code,
+      accClose: () => this.setState({ acc: null }),
+      accSubmit: () => {
+        const a = this.state.accf || {};
+        if (!(a.name || '').trim()) { this.setState({ accErr: 'Please add your name.' }); return; }
+        if (!emailOk(a.email)) { this.setState({ accErr: 'Please enter a valid email address.' }); return; }
+        this.setState({ accChecking: true, accErr: '' });
+        this.later(() => this.setState({ accChecking: false, cleared: true, accWho: a.name.trim().split(/\s+/)[0] }), 700);
+      },
+
+      ring: ringIds.map((id, i) => {
+        const p = PHOTOS.find((x) => x.id === id);
+        return { src: p.src, cap: p.cap, deg: i * 45, open: openPhoto(id) };
+      }),
+      gcats: [['all', 'All'], ['land', 'Landscapes'], ['theyyam', 'Theyyam'], ['nature', 'Nature']].map(([id, label]) => ({
+        label: label + ' · ' + (id === 'all' ? PHOTOS.length : PHOTOS.filter((p) => p.cat === id).length),
+        cls: id === gcat ? 'tab tab-on' : 'tab',
+        pressed: id === gcat ? 'true' : 'false',
+        pick: () => this.setState({ gcat: id })
+      })),
+      photos: shown.map((p) => ({
+        src: p.src, alt: p.alt, cap: p.cap, catLabel: CAT_LABEL[p.cat],
+        cls: 'tile' + (p.size ? ' t-' + p.size : ''),
+        open: openPhoto(p.id)
+      })),
+      lbOpen: !!s.lbId,
+      lbTop: s.lbTop || 120,
+      lb: lbList[lbIdx] || PHOTOS[0],
+      lbPos: lbIdx + 1,
+      lbTotal: lbList.length,
+      lbPrev: step(-1),
+      lbNext: step(1),
+      lbClose: () => this.setState({ lbId: null }),
+      lbKey: (e) => {
+        if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1)(); }
+        else if (e.key === 'ArrowRight') { e.preventDefault(); step(1)(); }
+        else if (e.key === 'Escape') { e.preventDefault(); this.setState({ lbId: null }); }
+      },
+
+      chatOpen: !!s.chatOpen,
+      chatExpanded: s.chatOpen ? 'true' : 'false',
+      chatTop: s.chatTop || 24,
+      chatRight: s.chatRight || 24,
+      chatRev: (s.chat || []).map((m) => ({ text: m.text, cls: m.from === 'me' ? 'bub bub-me' : 'bub bub-them' })).reverse(),
+      typing: !!s.typing,
+      draft: s.draft || '',
+      setDraft: (e) => this.setState({ draft: e.target.value }),
+      chatKey: (e) => { if (e.key === 'Enter') { e.preventDefault(); sendChat(); } },
+      sendChat: sendChat,
+      openChat: (e) => {
+        const p = anchor(e);
+        this.setState((prev) => ({
+          chatOpen: !prev.chatOpen,
+          chatTop: Math.max(24, p.y - 472),
+          chatRight: Math.max(16, p.right),
+          chat: prev.chat && prev.chat.length ? prev.chat : [{ from: 'them', text: 'Hi, I’m Arunjit. Ask me about roles, projects or freelance work — messages reach me in real time.' }]
+        }));
+      },
+      closeChat: () => this.setState({ chatOpen: false }),
+      cats,
+      chips: cat === 'all' ? all : groups[cat],
+      skillCount: all.length,
+      domains
+    };
+  }
+}
+</script>
+</body>
+</html>
